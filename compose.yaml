@@ -1,0 +1,35 @@
+services:
+  api:
+    build:
+      context: .
+      dockerfile: apps/api/Dockerfile
+    environment:
+      NABZ_DATABASE_URL: ${NABZ_DATABASE_URL:-sqlite:///./data/nabz.db}
+      NABZ_AI_PROVIDER: ${NABZ_AI_PROVIDER:-deterministic}
+      NABZ_GEMINI_API_KEY: ${NABZ_GEMINI_API_KEY:-}
+      NABZ_GEMINI_MODEL: ${NABZ_GEMINI_MODEL:-gemini-3.5-flash-lite}
+      NABZ_SPEECH_PROVIDER: ${NABZ_SPEECH_PROVIDER:-demo}
+      NABZ_SARVAM_API_KEY: ${NABZ_SARVAM_API_KEY:-}
+      NABZ_PROVIDER_TIMEOUT_SECONDS: ${NABZ_PROVIDER_TIMEOUT_SECONDS:-20}
+    volumes:
+      - nabz-data:/app/apps/api/data
+    ports:
+      - "127.0.0.1:8000:8000"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/v1/health', timeout=3)"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+  web:
+    build:
+      context: .
+      dockerfile: apps/web/Dockerfile
+    environment:
+      NABZ_BACKEND_URL: http://api:8000
+    depends_on:
+      api:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:3000:3000"
+volumes:
+  nabz-data:

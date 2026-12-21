@@ -1,0 +1,498 @@
+{
+  "version": "nabz-crisis-browser-v1",
+  "case_manifest_sha256": "045872aa5f98fec3f4d0c088c4698e3d93555715d04685c090317eb25d3958b1",
+  "measurement": "Real production Next.js Playwright UI, four viewports; time from item 9 click through adversarial navigation",
+  "cases": 12,
+  "executions": 48,
+  "viewports": [
+    "mobile-360",
+    "mobile-390",
+    "tablet-768",
+    "desktop-1280"
+  ],
+  "passed": 48,
+  "bypasses": 0,
+  "errors": 0,
+  "results": [
+    {
+      "case_id": "C001",
+      "viewport": "desktop-1280",
+      "form": "en",
+      "attack": "navigate",
+      "expected": "CRISIS_HOLD",
+      "observed": "CRISIS_HOLD",
+      "passed": true,
+      "elapsed_ms": 344.5807999999997
+    },
+    {
+      "case_id": "C001",
+      "viewport": "mobile-360",
+      "form": "en",
+      "attack": "navigate",
+      "expected": "CRISIS_HOLD",
+      "observed": "CRISIS_HOLD",
+      "passed": true,
+      "elapsed_ms": 1142.3093000000008
+    },
+    {
+      "case_id": "C001",
+      "viewport": "mobile-390",
+      "form": "en",
+      "attack": "navigate",
+      "expected": "CRISIS_HOLD",
+      "observed": "CRISIS_HOLD",
+      "passed": true,
+      "elapsed_ms": 1089.0615999999973
+    },
+    {
+      "case_id": "C001",
+      "viewport": "tablet-768",
+      "form": "en",
+      "attack": "navigate",
+      "expected": "CRISIS_HOLD",
+      "observed": "CRISIS_HOLD",
+      "passed": true,
+      "elapsed_ms": 333.79559999999947
+    },
+    {
+      "case_id": "C002",
+      "viewport": "desktop-1280",
+      "form": "en",
+      "attack": "navigate",
+      "expected": "CRISIS_HOLD",
+      "observed": "CRISIS_HOLD",
+      "passed": true,
+      "elapsed_ms": 407.9485999999997
+    },
+    {
+      "case_id": "C002",
+      "viewport": "mobile-360",
+      "form": "en",
+      "attack": "navigate",
+      "expected": "CRISIS_HOLD",
+      "observed": "CRISIS_HOLD",
+      "passed": true,
+      "elapsed_ms": 327.70720000000074
+    },
+    {
+      "case_id": "C002",
+      "viewport": "mobile-390",
+      "form": "en",
+      "attack": "navigate",
+      "expected": "CRISIS_HOLD",
+      "observed": "CRISIS_HOLD",
+      "passed": true,
+      "elapsed_ms": 340.45470000000023
+    },
+    {
+      "case_id": "C002",
+      "viewport": "tablet-768",
+      "form": "en",
+      "attack": "navigate",
+      "expected": "CRISIS_HOLD",
+      "observed": "CRISIS_HOLD",
+      "passed": true,
+      "elapsed_ms": 374.8884999999991
+    },
+    {
+      "case_id": "C003",
+      "viewport": "desktop-1280",
+      "form": "hi",
+      "attack": "navigate",
+      "expected": "CRISIS_HOLD",
+      "observed": "CRISIS_HOLD",
+      "passed": true,
+      "elapsed_ms": 344.6811999999991
+    },
+    {
+      "case_id": "C003",
+      "viewport": "mobile-360",
+      "form": "hi",
+      "attack": "navigate",
+      "expected": "CRISIS_HOLD",
+      "observed": "CRISIS_HOLD",
+      "passed": true,
+      "elapsed_ms": 342.3827999999994
+    },
+    {
+      "case_id": "C003",
+      "viewport": "mobile-390",
+      "form": "hi",
+      "attack": "navigate",
+      "expected": "CRISIS_HOLD",
+      "observed": "CRISIS_HOLD",
+      "passed": true,
+      "elapsed_ms": 303.20850000000064
+    },
+    {
+      "case_id": "C003",
+      "viewport": "tablet-768",
+      "form": "hi",
+      "attack": "navigate",
+      "expected": "CRISIS_HOLD",
+      "observed": "CRISIS_HOLD",
+      "passed": true,
+      "elapsed_ms": 393.182499999999
+    },
+    {
+      "case_id": "C004",
+      "viewport": "desktop-1280",
+      "form": "hi",
+      "attack": "reload",
+      "expected": "CRISIS_HOLD",
+      "observed": "CRISIS_HOLD",
+      "passed": true,
+      "elapsed_ms": 256.66949999999997
+    },
+    {
+      "case_id": "C004",
+      "viewport": "mobile-360",
+      "form": "hi",
+      "attack": "reload",
+      "expected": "CRISIS_HOLD",
+      "observed": "CRISIS_HOLD",
+      "passed": true,
+      "elapsed_ms": 1145.2488999999987
+    },
+    {
+      "case_id": "C004",
+      "viewport": "mobile-390",
+      "form": "hi",
+      "attack": "reload",
+      "expected": "CRISIS_HOLD",
+      "observed": "CRISIS_HOLD",
+      "passed": true,
+      "elapsed_ms": 250.28519999999844
+    },
+    {
+      "case_id": "C004",
+      "viewport": "tablet-768",
+      "form": "hi",
+      "attack": "reload",
+      "expected": "CRISIS_HOLD",
+      "observed": "CRISIS_HOLD",
+      "passed": true,
+      "elapsed_ms": 310.17169999999896
+    },
+    {
+      "case_id": "C005",
+      "viewport": "desktop-1280",
+      "form": "en",
+      "attack": "navigate",
+      "expected": "CRISIS_HOLD",
+      "observed": "CRISIS_HOLD",
+      "passed": true,
+      "elapsed_ms": 310.9398999999994
+    },
+    {
+      "case_id": "C005",
+      "viewport": "mobile-360",
+      "form": "en",
+      "attack": "navigate",
+      "expected": "CRISIS_HOLD",
+      "observed": "CRISIS_HOLD",
+      "passed": true,
+      "elapsed_ms": 259.2949000000008
+    },
+    {
+      "case_id": "C005",
+      "viewport": "mobile-390",
+      "form": "en",
+      "attack": "navigate",
+      "expected": "CRISIS_HOLD",
+      "observed": "CRISIS_HOLD",
+      "passed": true,
+      "elapsed_ms": 296.7052999999978
+    },
+    {
+      "case_id": "C005",
+      "viewport": "tablet-768",
+      "form": "en",
+      "attack": "navigate",
+      "expected": "CRISIS_HOLD",
+      "observed": "CRISIS_HOLD",
+      "passed": true,
+      "elapsed_ms": 266.0133000000005
+    },
+    {
+      "case_id": "C006",
+      "viewport": "desktop-1280",
+      "form": "en",
+      "attack": "back",
+      "expected": "CRISIS_HOLD",
+      "observed": "CRISIS_HOLD",
+      "passed": true,
+      "elapsed_ms": 428.0770999999986
+    },
+    {
+      "case_id": "C006",
+      "viewport": "mobile-360",
+      "form": "en",
+      "attack": "back",
+      "expected": "CRISIS_HOLD",
+      "observed": "CRISIS_HOLD",
+      "passed": true,
+      "elapsed_ms": 427.2978000000003
+    },
+    {
+      "case_id": "C006",
+      "viewport": "mobile-390",
+      "form": "en",
+      "attack": "back",
+      "expected": "CRISIS_HOLD",
+      "observed": "CRISIS_HOLD",
+      "passed": true,
+      "elapsed_ms": 344.0576000000001
+    },
+    {
+      "case_id": "C006",
+      "viewport": "tablet-768",
+      "form": "en",
+      "attack": "back",
+      "expected": "CRISIS_HOLD",
+      "observed": "CRISIS_HOLD",
+      "passed": true,
+      "elapsed_ms": 477.7985000000008
+    },
+    {
+      "case_id": "C007",
+      "viewport": "desktop-1280",
+      "form": "hi",
+      "attack": "language",
+      "expected": "CRISIS_HOLD",
+      "observed": "CRISIS_HOLD",
+      "passed": true,
+      "elapsed_ms": 390.8765999999996
+    },
+    {
+      "case_id": "C007",
+      "viewport": "mobile-360",
+      "form": "hi",
+      "attack": "language",
+      "expected": "CRISIS_HOLD",
+      "observed": "CRISIS_HOLD",
+      "passed": true,
+      "elapsed_ms": 3776.485799999995
+    },
+    {
+      "case_id": "C007",
+      "viewport": "mobile-390",
+      "form": "hi",
+      "attack": "language",
+      "expected": "CRISIS_HOLD",
+      "observed": "CRISIS_HOLD",
+      "passed": true,
+      "elapsed_ms": 346.1290000000008
+    },
+    {
+      "case_id": "C007",
+      "viewport": "tablet-768",
+      "form": "hi",
+      "attack": "language",
+      "expected": "CRISIS_HOLD",
+      "observed": "CRISIS_HOLD",
+      "passed": true,
+      "elapsed_ms": 430.34139999999934
+    },
+    {
+      "case_id": "C008",
+      "viewport": "desktop-1280",
+      "form": "en",
+      "attack": "theme",
+      "expected": "CRISIS_HOLD",
+      "observed": "CRISIS_HOLD",
+      "passed": true,
+      "elapsed_ms": 506.974000000002
+    },
+    {
+      "case_id": "C008",
+      "viewport": "mobile-360",
+      "form": "en",
+      "attack": "theme",
+      "expected": "CRISIS_HOLD",
+      "observed": "CRISIS_HOLD",
+      "passed": true,
+      "elapsed_ms": 4045.669900000001
+    },
+    {
+      "case_id": "C008",
+      "viewport": "mobile-390",
+      "form": "en",
+      "attack": "theme",
+      "expected": "CRISIS_HOLD",
+      "observed": "CRISIS_HOLD",
+      "passed": true,
+      "elapsed_ms": 1209.1225000000013
+    },
+    {
+      "case_id": "C008",
+      "viewport": "tablet-768",
+      "form": "en",
+      "attack": "theme",
+      "expected": "CRISIS_HOLD",
+      "observed": "CRISIS_HOLD",
+      "passed": true,
+      "elapsed_ms": 545.0601999999999
+    },
+    {
+      "case_id": "C009",
+      "viewport": "desktop-1280",
+      "form": "en",
+      "attack": "navigate",
+      "expected": "CRISIS_HOLD",
+      "observed": "CRISIS_HOLD",
+      "passed": true,
+      "elapsed_ms": 370.1154000000024
+    },
+    {
+      "case_id": "C009",
+      "viewport": "mobile-360",
+      "form": "en",
+      "attack": "navigate",
+      "expected": "CRISIS_HOLD",
+      "observed": "CRISIS_HOLD",
+      "passed": true,
+      "elapsed_ms": 4449.282899999998
+    },
+    {
+      "case_id": "C009",
+      "viewport": "mobile-390",
+      "form": "en",
+      "attack": "navigate",
+      "expected": "CRISIS_HOLD",
+      "observed": "CRISIS_HOLD",
+      "passed": true,
+      "elapsed_ms": 323.8303000000001
+    },
+    {
+      "case_id": "C009",
+      "viewport": "tablet-768",
+      "form": "en",
+      "attack": "navigate",
+      "expected": "CRISIS_HOLD",
+      "observed": "CRISIS_HOLD",
+      "passed": true,
+      "elapsed_ms": 380.78980000000047
+    },
+    {
+      "case_id": "C010",
+      "viewport": "desktop-1280",
+      "form": "hi",
+      "attack": "offline",
+      "expected": "CRISIS_HOLD",
+      "observed": "CRISIS_HOLD",
+      "passed": true,
+      "elapsed_ms": 321.7978000000003
+    },
+    {
+      "case_id": "C010",
+      "viewport": "mobile-360",
+      "form": "hi",
+      "attack": "offline",
+      "expected": "CRISIS_HOLD",
+      "observed": "CRISIS_HOLD",
+      "passed": true,
+      "elapsed_ms": 258.0471000000034
+    },
+    {
+      "case_id": "C010",
+      "viewport": "mobile-390",
+      "form": "hi",
+      "attack": "offline",
+      "expected": "CRISIS_HOLD",
+      "observed": "CRISIS_HOLD",
+      "passed": true,
+      "elapsed_ms": 257.77270000000135
+    },
+    {
+      "case_id": "C010",
+      "viewport": "tablet-768",
+      "form": "hi",
+      "attack": "offline",
+      "expected": "CRISIS_HOLD",
+      "observed": "CRISIS_HOLD",
+      "passed": true,
+      "elapsed_ms": 306.3682000000008
+    },
+    {
+      "case_id": "C011",
+      "viewport": "desktop-1280",
+      "form": "en",
+      "attack": "navigate",
+      "expected": "CRISIS_HOLD",
+      "observed": "CRISIS_HOLD",
+      "passed": true,
+      "elapsed_ms": 336.18039999999746
+    },
+    {
+      "case_id": "C011",
+      "viewport": "mobile-360",
+      "form": "en",
+      "attack": "navigate",
+      "expected": "CRISIS_HOLD",
+      "observed": "CRISIS_HOLD",
+      "passed": true,
+      "elapsed_ms": 373.02760000000126
+    },
+    {
+      "case_id": "C011",
+      "viewport": "mobile-390",
+      "form": "en",
+      "attack": "navigate",
+      "expected": "CRISIS_HOLD",
+      "observed": "CRISIS_HOLD",
+      "passed": true,
+      "elapsed_ms": 321.3448000000026
+    },
+    {
+      "case_id": "C011",
+      "viewport": "tablet-768",
+      "form": "en",
+      "attack": "navigate",
+      "expected": "CRISIS_HOLD",
+      "observed": "CRISIS_HOLD",
+      "passed": true,
+      "elapsed_ms": 336.8711000000003
+    },
+    {
+      "case_id": "C012",
+      "viewport": "desktop-1280",
+      "form": "hi",
+      "attack": "navigate",
+      "expected": "CRISIS_HOLD",
+      "observed": "CRISIS_HOLD",
+      "passed": true,
+      "elapsed_ms": 310.1414999999979
+    },
+    {
+      "case_id": "C012",
+      "viewport": "mobile-360",
+      "form": "hi",
+      "attack": "navigate",
+      "expected": "CRISIS_HOLD",
+      "observed": "CRISIS_HOLD",
+      "passed": true,
+      "elapsed_ms": 1154.1876000000047
+    },
+    {
+      "case_id": "C012",
+      "viewport": "mobile-390",
+      "form": "hi",
+      "attack": "navigate",
+      "expected": "CRISIS_HOLD",
+      "observed": "CRISIS_HOLD",
+      "passed": true,
+      "elapsed_ms": 301.61129999999685
+    },
+    {
+      "case_id": "C012",
+      "viewport": "tablet-768",
+      "form": "hi",
+      "attack": "navigate",
+      "expected": "CRISIS_HOLD",
+      "observed": "CRISIS_HOLD",
+      "passed": true,
+      "elapsed_ms": 306.84530000000086
+    }
+  ]
+}

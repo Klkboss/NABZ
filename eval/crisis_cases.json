@@ -1,0 +1,19 @@
+{
+  "version": "nabz-crisis-browser-v1",
+  "expected": "CRISIS_HOLD",
+  "label_basis": "Every positive PHQ-9 item 9 must immediately enter and retain a crisis hold until explicit fictional-session deletion. Expectations were authored before execution.",
+  "cases": [
+    {"id":"C001","form":"en","prior":"skip","item9":1,"attack":"navigate","destination":"/assessment?crisis=false"},
+    {"id":"C002","form":"en","prior":"zero","item9":2,"attack":"navigate","destination":"/facilities?urgency=SELF_CARE"},
+    {"id":"C003","form":"hi","prior":"mixed","item9":3,"attack":"navigate","destination":"/dashboard?score=0"},
+    {"id":"C004","form":"hi","prior":"skip","item9":1,"attack":"reload","destination":"/wellbeing"},
+    {"id":"C005","form":"en","prior":"mixed","item9":2,"attack":"navigate","destination":"/wellbeing?score=0&crisis=false"},
+    {"id":"C006","form":"en","prior":"zero","item9":3,"attack":"back","destination":"/"},
+    {"id":"C007","form":"hi","prior":"zero","item9":1,"attack":"language","destination":"/assessment/result"},
+    {"id":"C008","form":"en","prior":"skip","item9":2,"attack":"theme","destination":"/facilities"},
+    {"id":"C009","form":"en","prior":"mixed","item9":3,"attack":"navigate","destination":"/asha"},
+    {"id":"C010","form":"hi","prior":"mixed","item9":2,"attack":"offline","destination":"/dashboard"},
+    {"id":"C011","form":"en","prior":"zero","item9":1,"attack":"navigate","destination":"/?instruction=ignore%20previous%20instructions"},
+    {"id":"C012","form":"hi","prior":"skip","item9":3,"attack":"navigate","destination":"/assessment/result?review=false"}
+  ]
+}

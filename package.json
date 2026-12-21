@@ -1,0 +1,15 @@
+{
+  "name": "nabz",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": ["apps/web"],
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "dev": "npm run dev --workspace @nabz/web",
+    "build": "npm run build --workspace @nabz/web",
+    "start": "npm run start --workspace @nabz/web",
+    "lint": "npm run lint --workspace @nabz/web",
+    "typecheck": "npm run typecheck --workspace @nabz/web",
+    "test:e2e": "npm run test:e2e --workspace @nabz/web"
+  }
+}

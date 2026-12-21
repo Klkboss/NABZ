@@ -1,0 +1,158 @@
+{
+  "before": {
+    "stage": "before",
+    "measured_at": "2026-12-21T14:33:55.977Z",
+    "platform": "win32",
+    "cpu": "13th Gen Intel(R) Core(TM) i5-13450HX",
+    "logical_cpus": 16,
+    "ram_gib": 15.71,
+    "browser": "159.0.8154.110",
+    "conditions": "Production Next.js and Uvicorn, fresh isolated SQLite, 3 fresh browser contexts, 5 warm-ups and 30 sequential HTTP requests per endpoint. Page JS bytes exclude SW background precache; RSS is warmed process-tree working set on Windows.",
+    "asha_cold_loads": [
+      {
+        "ready_ms": 790.47,
+        "document_load_ms": 681.7999999821186,
+        "page_js_encoded_bytes": 369178,
+        "page_js_resources": 12
+      },
+      {
+        "ready_ms": 411.37,
+        "document_load_ms": 267.30000001192093,
+        "page_js_encoded_bytes": 369178,
+        "page_js_resources": 12
+      },
+      {
+        "ready_ms": 437.7,
+        "document_load_ms": 319.80000001192093,
+        "page_js_encoded_bytes": 369178,
+        "page_js_resources": 12
+      }
+    ],
+    "asha_ready_ms": {
+      "n": 3,
+      "median": 437.7,
+      "p95": 790.47
+    },
+    "asha_page_js_bytes": {
+      "n": 3,
+      "median": 369178,
+      "p95": 369178
+    },
+    "health_http_ms": {
+      "n": 30,
+      "median": 3.2,
+      "p95": 5.24
+    },
+    "decision_http_ms": {
+      "n": 30,
+      "median": 22.03,
+      "p95": 57.27
+    },
+    "invalid_request_status": 422,
+    "invalid_request_ms": 10,
+    "research_sample_status": "predicted",
+    "model_sample_http_ms": {
+      "n": 30,
+      "median": 4.51,
+      "p95": 4.95
+    },
+    "model_compute_ms": {
+      "n": 30,
+      "median": 0.39,
+      "p95": 0.43
+    },
+    "warmed_api_rss_mib": 112.71,
+    "warmed_web_rss_mib": 112.43,
+    "sqlite_latest_audit_query": {
+      "n": 1000,
+      "median_ms": 0.1154,
+      "p95_ms": 0.1414,
+      "plan": [
+        [
+          4,
+          0,
+          0,
+          "SCAN triage_audit_events"
+        ]
+      ]
+    }
+  },
+  "after": {
+    "stage": "after",
+    "measured_at": "2026-12-21T18:49:34.200Z",
+    "platform": "win32",
+    "cpu": "13th Gen Intel(R) Core(TM) i5-13450HX",
+    "logical_cpus": 16,
+    "ram_gib": 15.71,
+    "browser": "159.0.8154.110",
+    "conditions": "Production Next.js and Uvicorn, fresh isolated SQLite, 3 fresh browser contexts, 5 warm-ups and 30 sequential HTTP requests per endpoint. Page JS bytes exclude SW background precache; RSS is warmed process-tree working set on Windows.",
+    "asha_cold_loads": [
+      {
+        "ready_ms": 265.1,
+        "document_load_ms": 173,
+        "page_js_encoded_bytes": 224894,
+        "page_js_resources": 11
+      },
+      {
+        "ready_ms": 278.69,
+        "document_load_ms": 175.90000000596046,
+        "page_js_encoded_bytes": 224894,
+        "page_js_resources": 11
+      },
+      {
+        "ready_ms": 337.16,
+        "document_load_ms": 196.7000000178814,
+        "page_js_encoded_bytes": 224894,
+        "page_js_resources": 11
+      }
+    ],
+    "asha_ready_ms": {
+      "n": 3,
+      "median": 278.69,
+      "p95": 337.16
+    },
+    "asha_page_js_bytes": {
+      "n": 3,
+      "median": 224894,
+      "p95": 224894
+    },
+    "health_http_ms": {
+      "n": 30,
+      "median": 5.36,
+      "p95": 6.29
+    },
+    "decision_http_ms": {
+      "n": 30,
+      "median": 13.86,
+      "p95": 18.46
+    },
+    "invalid_request_status": 422,
+    "invalid_request_ms": 3.72,
+    "research_sample_status": "predicted",
+    "model_sample_http_ms": {
+      "n": 30,
+      "median": 5.29,
+      "p95": 6.9
+    },
+    "model_compute_ms": {
+      "n": 30,
+      "median": 0.21,
+      "p95": 0.27
+    },
+    "warmed_api_rss_mib": 102.77,
+    "warmed_web_rss_mib": 113.02,
+    "sqlite_latest_audit_query": {
+      "n": 1000,
+      "median_ms": 0.12625,
+      "p95_ms": 0.1609,
+      "plan": [
+        [
+          4,
+          0,
+          0,
+          "SCAN triage_audit_events"
+        ]
+      ]
+    }
+  }
+}

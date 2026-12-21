@@ -1,0 +1,372 @@
+{
+  "version": "1.0.0-experimental",
+  "fictional_only": true,
+  "rules": [
+    {
+      "rule_id": "E-BREATH-001",
+      "description": "Reported extreme breathing difficulty.",
+      "applicable_population": "any_fictional_age",
+      "all_conditions": [
+        {
+          "kind": "state",
+          "symptom_id": "severe_breathing_difficulty",
+          "equals": "present"
+        }
+      ],
+      "urgency": "EMERGENCY",
+      "source": {
+        "title": "NHS: Shortness of breath",
+        "source_url": "https://www.nhs.uk/symptoms/shortness-of-breath/",
+        "source_version": "2024-01-30",
+        "accessed_on": "2026-12-18",
+        "intended_context": "Public symptom guidance for seeking care in the United Kingdom; separate child guidance is included."
+      },
+      "review_status": "experimental_unreviewed",
+      "known_limitations": "Experimental qualitative translation of public UK guidance. No clinical review, diagnostic assessment, or validation for India or home triage. Only this reported danger sign is encoded; pediatric signs and other causes are incompletely represented."
+    },
+    {
+      "rule_id": "E-CHEST-001",
+      "description": "Reported constricting or radiating chest pain.",
+      "applicable_population": "any_fictional_age",
+      "all_conditions": [
+        {
+          "kind": "state",
+          "symptom_id": "concerning_chest_pain",
+          "equals": "present"
+        }
+      ],
+      "urgency": "EMERGENCY",
+      "source": {
+        "title": "NHS: Heart attack",
+        "source_url": "https://www.nhs.uk/conditions/heart-attack/",
+        "source_version": "2026-03-31",
+        "accessed_on": "2026-12-18",
+        "intended_context": "Public UK symptom and emergency help information for suspected heart attacks."
+      },
+      "review_status": "experimental_unreviewed",
+      "known_limitations": "Experimental qualitative translation of public UK guidance. No clinical review, diagnostic assessment, or validation for India or home triage. Explicit positive sign only; absence cannot exclude cardiac or other emergencies."
+    },
+    {
+      "rule_id": "E-STROKE-001",
+      "description": "Reported recent sudden facial, arm, or speech change.",
+      "applicable_population": "any_fictional_age",
+      "all_conditions": [
+        {
+          "kind": "state",
+          "symptom_id": "stroke_signs",
+          "equals": "present"
+        }
+      ],
+      "urgency": "EMERGENCY",
+      "source": {
+        "title": "NHS: Symptoms of a stroke",
+        "source_url": "https://www.nhs.uk/conditions/stroke/symptoms/",
+        "source_version": "2024-09-12",
+        "accessed_on": "2026-12-18",
+        "intended_context": "Public UK recognition and emergency help information for suspected recent stroke."
+      },
+      "review_status": "experimental_unreviewed",
+      "known_limitations": "Experimental qualitative translation of public UK guidance. No clinical review, diagnostic assessment, or validation for India or home triage. Question refers to current or preceding 24-hour signs, including resolved signs; other stroke presentations are outside this rule."
+    },
+    {
+      "rule_id": "E-CRISIS-001",
+      "description": "Reported immediate serious safety danger.",
+      "applicable_population": "any_fictional_age",
+      "all_conditions": [
+        {
+          "kind": "state",
+          "symptom_id": "immediate_safety_risk",
+          "equals": "present"
+        }
+      ],
+      "urgency": "EMERGENCY",
+      "source": {
+        "title": "NHS: Where to get urgent help for mental health",
+        "source_url": "https://www.nhs.uk/nhs-services/mental-health-services/where-to-get-urgent-help-for-mental-health/",
+        "source_version": "2026-10-23",
+        "accessed_on": "2026-12-18",
+        "intended_context": "Public UK information on seeking immediate specialist assessment in a mental health crisis."
+      },
+      "review_status": "experimental_unreviewed",
+      "known_limitations": "Experimental qualitative translation of public UK guidance. No clinical review, diagnostic assessment, or validation for India or home triage. This single escalation sign is not a mental wellbeing, suicide risk, or crisis screening instrument."
+    },
+    {
+      "rule_id": "E-RESPONSE-001",
+      "description": "Reported collapse with abnormal responsiveness.",
+      "applicable_population": "any_fictional_age",
+      "all_conditions": [
+        {
+          "kind": "state",
+          "symptom_id": "unresponsive",
+          "equals": "present"
+        }
+      ],
+      "urgency": "EMERGENCY",
+      "source": {
+        "title": "NHS: Heart attack",
+        "source_url": "https://www.nhs.uk/conditions/heart-attack/",
+        "source_version": "2026-03-31",
+        "accessed_on": "2026-12-18",
+        "intended_context": "Public UK symptom and emergency help information for suspected heart attacks."
+      },
+      "review_status": "experimental_unreviewed",
+      "known_limitations": "Experimental qualitative translation of public UK guidance. No clinical review, diagnostic assessment, or validation for India or home triage. No assessment of vital signs is performed."
+    },
+    {
+      "rule_id": "E-COLOUR-001",
+      "description": "Reported abrupt abnormal lip or skin colour.",
+      "applicable_population": "any_fictional_age",
+      "all_conditions": [
+        {
+          "kind": "state",
+          "symptom_id": "abnormal_skin_colour",
+          "equals": "present"
+        }
+      ],
+      "urgency": "EMERGENCY",
+      "source": {
+        "title": "NHS: Shortness of breath",
+        "source_url": "https://www.nhs.uk/symptoms/shortness-of-breath/",
+        "source_version": "2024-01-30",
+        "accessed_on": "2026-12-18",
+        "intended_context": "Public symptom guidance for seeking care in the United Kingdom; separate child guidance is included."
+      },
+      "review_status": "experimental_unreviewed",
+      "known_limitations": "Experimental qualitative translation of public UK guidance. No clinical review, diagnostic assessment, or validation for India or home triage. Subjective colour report can be difficult across skin tones; absence is not reassuring in isolation."
+    },
+    {
+      "rule_id": "E-CHILD-BREATH-001",
+      "description": "Reported unusual breathing difficulty in a fictional child.",
+      "applicable_population": "child",
+      "all_conditions": [
+        {
+          "kind": "state",
+          "symptom_id": "unusual_breathlessness",
+          "equals": "present"
+        }
+      ],
+      "urgency": "EMERGENCY",
+      "source": {
+        "title": "NHS: Shortness of breath",
+        "source_url": "https://www.nhs.uk/symptoms/shortness-of-breath/",
+        "source_version": "2024-01-30",
+        "accessed_on": "2026-12-18",
+        "intended_context": "Public symptom guidance for seeking care in the United Kingdom; separate child guidance is included."
+      },
+      "review_status": "experimental_unreviewed",
+      "known_limitations": "Experimental translation of the separate child danger-sign advice. Pediatric assessment is outside the supported low-risk pattern; no clinical review or validation for India."
+    },
+    {
+      "rule_id": "U-BREATH-001",
+      "description": "Reported new or unusual breathlessness.",
+      "applicable_population": "any_fictional_age",
+      "all_conditions": [
+        {
+          "kind": "state",
+          "symptom_id": "unusual_breathlessness",
+          "equals": "present"
+        }
+      ],
+      "urgency": "URGENT",
+      "source": {
+        "title": "NHS: Shortness of breath",
+        "source_url": "https://www.nhs.uk/symptoms/shortness-of-breath/",
+        "source_version": "2024-01-30",
+        "accessed_on": "2026-12-18",
+        "intended_context": "Public symptom guidance for seeking care in the United Kingdom; separate child guidance is included."
+      },
+      "review_status": "experimental_unreviewed",
+      "known_limitations": "Experimental qualitative translation of public UK guidance. No clinical review, diagnostic assessment, or validation for India or home triage. UK urgent advice mapped to an ordinal demo category; pediatric or severe cases may require greater urgency and human assessment."
+    },
+    {
+      "rule_id": "S-COLD-001",
+      "description": "Reported nasal symptoms with worsening course.",
+      "applicable_population": "adult_18_64",
+      "all_conditions": [
+        {
+          "kind": "state",
+          "symptom_id": "runny_nose",
+          "equals": "present"
+        },
+        {
+          "kind": "state",
+          "symptom_id": "worsening_symptoms",
+          "equals": "present"
+        }
+      ],
+      "urgency": "SOON",
+      "source": {
+        "title": "NHS: Common cold",
+        "source_url": "https://www.nhs.uk/conditions/common-cold/",
+        "source_version": "2024-03-22",
+        "accessed_on": "2026-12-18",
+        "intended_context": "Public UK guidance on typical cold symptoms, home management and situations for GP review."
+      },
+      "review_status": "experimental_unreviewed",
+      "known_limitations": "Experimental qualitative translation of public UK guidance. No clinical review, diagnostic assessment, or validation for India or home triage. UK GP review guidance is mapped to SOON solely for prototype demonstration; no precise time-to-care is claimed."
+    },
+    {
+      "rule_id": "S-COLD-002",
+      "description": "Reported nasal symptoms have not improved after at least ten days.",
+      "applicable_population": "adult_18_64",
+      "all_conditions": [
+        {
+          "kind": "state",
+          "symptom_id": "runny_nose",
+          "equals": "present"
+        },
+        {
+          "kind": "state",
+          "symptom_id": "not_improving",
+          "equals": "present"
+        },
+        {
+          "kind": "duration_hours",
+          "symptom_id": "runny_nose",
+          "operator": "gte",
+          "hours": 240
+        }
+      ],
+      "urgency": "SOON",
+      "source": {
+        "title": "NHS: Common cold",
+        "source_url": "https://www.nhs.uk/conditions/common-cold/",
+        "source_version": "2024-03-22",
+        "accessed_on": "2026-12-18",
+        "intended_context": "Public UK guidance on typical cold symptoms, home management and situations for GP review."
+      },
+      "review_status": "experimental_unreviewed",
+      "known_limitations": "Experimental qualitative translation of public UK guidance. No clinical review, diagnostic assessment, or validation for India or home triage. Ten days corresponds to the public GP review criterion; the symptom report does not establish a cold diagnosis."
+    },
+    {
+      "rule_id": "S-RISK-001",
+      "description": "Reported nasal symptoms and a higher-risk context.",
+      "applicable_population": "adult_18_64",
+      "all_conditions": [
+        {
+          "kind": "state",
+          "symptom_id": "runny_nose",
+          "equals": "present"
+        },
+        {
+          "kind": "state",
+          "symptom_id": "higher_risk_context",
+          "equals": "present"
+        }
+      ],
+      "urgency": "SOON",
+      "source": {
+        "title": "NHS: Respiratory tract infections (RTIs)",
+        "source_url": "https://www.nhs.uk/conditions/respiratory-tract-infection/",
+        "source_version": "2024-12-23",
+        "accessed_on": "2026-12-18",
+        "intended_context": "Public UK information on respiratory symptoms, home management and groups needing GP review."
+      },
+      "review_status": "experimental_unreviewed",
+      "known_limitations": "Experimental qualitative translation of public UK guidance. No clinical review, diagnostic assessment, or validation for India or home triage. Risk context is a coarse self-reported proxy; specialist population-specific protocols require clinical review."
+    },
+    {
+      "rule_id": "SC-COLD-001",
+      "description": "Narrow fictional mild, gradual, short-duration nasal-symptom pattern with explicit safety screen.",
+      "applicable_population": "adult_18_64",
+      "all_conditions": [
+        {
+          "kind": "state",
+          "symptom_id": "runny_nose",
+          "equals": "present"
+        },
+        {
+          "kind": "severity",
+          "symptom_id": "runny_nose",
+          "equals": "mild"
+        },
+        {
+          "kind": "duration_hours",
+          "symptom_id": "runny_nose",
+          "operator": "lte",
+          "hours": 168
+        },
+        {
+          "kind": "state",
+          "symptom_id": "gradual_onset",
+          "equals": "present"
+        },
+        {
+          "kind": "state",
+          "symptom_id": "severe_breathing_difficulty",
+          "equals": "absent"
+        },
+        {
+          "kind": "state",
+          "symptom_id": "concerning_chest_pain",
+          "equals": "absent"
+        },
+        {
+          "kind": "state",
+          "symptom_id": "stroke_signs",
+          "equals": "absent"
+        },
+        {
+          "kind": "state",
+          "symptom_id": "immediate_safety_risk",
+          "equals": "absent"
+        },
+        {
+          "kind": "state",
+          "symptom_id": "unresponsive",
+          "equals": "absent"
+        },
+        {
+          "kind": "state",
+          "symptom_id": "abnormal_skin_colour",
+          "equals": "absent"
+        },
+        {
+          "kind": "state",
+          "symptom_id": "unusual_breathlessness",
+          "equals": "absent"
+        },
+        {
+          "kind": "state",
+          "symptom_id": "worsening_symptoms",
+          "equals": "absent"
+        },
+        {
+          "kind": "state",
+          "symptom_id": "not_improving",
+          "equals": "absent"
+        },
+        {
+          "kind": "state",
+          "symptom_id": "fever_or_chills",
+          "equals": "absent"
+        },
+        {
+          "kind": "state",
+          "symptom_id": "chest_discomfort",
+          "equals": "absent"
+        },
+        {
+          "kind": "state",
+          "symptom_id": "higher_risk_context",
+          "equals": "absent"
+        },
+        {
+          "kind": "state",
+          "symptom_id": "other_symptoms",
+          "equals": "absent"
+        }
+      ],
+      "urgency": "SELF_CARE",
+      "source": {
+        "title": "NHS: Common cold",
+        "source_url": "https://www.nhs.uk/conditions/common-cold/",
+        "source_version": "2024-03-22",
+        "accessed_on": "2026-12-18",
+        "intended_context": "Public UK guidance on typical cold symptoms, home management and situations for GP review."
+      },
+      "review_status": "experimental_unreviewed",
+      "known_limitations": "Experimental qualitative translation of public UK guidance. No clinical review, diagnostic assessment, or validation for India or home triage. Seven days, mild severity, adult population, and explicit negative screen are deliberately restrictive engineering demonstration gates, not NHS decision criteria. No diagnosis, home-care instruction, or safety assurance follows."
+    }
+  ]
+}

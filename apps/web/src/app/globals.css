@@ -1,0 +1,159 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light;
+  --background: #f3f7f6;
+  --foreground: #143138;
+  --card: #ffffff;
+  --card-foreground: #143138;
+  --primary: #0b6c64;
+  --primary-foreground: #ffffff;
+  --muted: #e9f2ef;
+  --muted-foreground: #4c6265;
+  --border: #cddfda;
+  --ring: #0b6c64;
+  --blue: #225e88;
+  --blue-surface: #e5eff8;
+  --danger: #9e2428;
+  --danger-surface: #fff0ed;
+  --warning: #865115;
+  --warning-surface: #fff4db;
+  --success: #24664a;
+  --success-surface: #e8f6ed;
+  --radius: 0.75rem;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --background: #102329;
+  --foreground: #edf5f1;
+  --card: #172f35;
+  --card-foreground: #edf5f1;
+  --primary: #81dfc8;
+  --primary-foreground: #0c302c;
+  --muted: #243e44;
+  --muted-foreground: #b6cbca;
+  --border: #3d585c;
+  --ring: #a5f1db;
+  --blue: #9acdfb;
+  --blue-surface: #213d51;
+  --danger: #ffc1b7;
+  --danger-surface: #482b30;
+  --warning: #f9d69a;
+  --warning-surface: #493d2a;
+  --success: #a4e4bb;
+  --success-surface: #243e33;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --color-ring: var(--ring);
+  --color-blue: var(--blue);
+  --color-blue-surface: var(--blue-surface);
+  --color-danger: var(--danger);
+  --color-danger-surface: var(--danger-surface);
+  --color-warning: var(--warning);
+  --color-warning-surface: var(--warning-surface);
+  --color-success: var(--success);
+  --color-success-surface: var(--success-surface);
+  --radius-lg: var(--radius);
+  --font-sans: "Segoe UI", "Noto Sans Devanagari", "Nirmala UI", Mangal, Arial, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
+
+html[lang="hi"] body {
+  font-family: "Noto Sans Devanagari", "Nirmala UI", Mangal, "Segoe UI", sans-serif;
+  line-height: 1.6;
+}
+
+html[lang="hi"] h1,
+html[lang="hi"] h2,
+html[lang="hi"] h3 {
+  line-height: 1.4;
+  letter-spacing: normal;
+}
+
+button:not(:disabled), summary {
+  cursor: pointer;
+}
+
+input, select, textarea {
+  max-width: 100%;
+}
+
+::selection {
+  background: var(--primary);
+  color: var(--primary-foreground);
+}
+
+.skip-link {
+  position: fixed;
+  z-index: 100;
+  top: 8px;
+  left: 8px;
+  padding: 12px 16px;
+  border-radius: 8px;
+  background: var(--primary);
+  color: var(--primary-foreground);
+  transform: translateY(-150%);
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
+
+.nabz-map .leaflet-marker-icon.nabz-facility-marker {
+  display: grid;
+  place-items: center;
+  border: 2px solid white;
+  border-radius: 50%;
+  background: #0b6c64;
+  color: white;
+  font-weight: 700;
+  font-size: 14px;
+  box-shadow: 0 1px 5px #0005;
+}
+
+.nabz-location-marker {
+  border: 3px solid white;
+  border-radius: 50%;
+  background: #225e88;
+  box-shadow: 0 0 0 3px #225e8840;
+}
+
+.nabz-map.leaflet-container.nabz-demo-map {
+  background-color: var(--muted);
+  background-image: radial-gradient(var(--border) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+.nabz-map.leaflet-container .leaflet-control-zoom.leaflet-bar a {
+  width: 44px;
+  height: 44px;
+  line-height: 44px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

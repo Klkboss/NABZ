@@ -1,0 +1,1765 @@
+{
+  "dataset_version": "10.6084/m9.figshare.22687585.v2",
+  "verified_files": [
+    {
+      "name": "release_evidences.json",
+      "bytes": 120263,
+      "publisher_md5": "0660962abe0bbf99e1fb77188c253597",
+      "sha256": "281c78b044ae60514e28ecc9052d08a8225dd3e2db3f00f8788b99c47b05e0c0"
+    },
+    {
+      "name": "release_conditions.json",
+      "bytes": 20889,
+      "publisher_md5": "a992eadcff3099dd72e1820fbd2115aa",
+      "sha256": "56edf4682d8e86a4209fc3a33932e50ce03d1cc1fecc326c26d5ef8fa5c24890"
+    },
+    {
+      "name": "release_train_patients.zip",
+      "bytes": 140923730,
+      "publisher_md5": "f75a78420ccb061951daa4db2d62139b",
+      "sha256": "174ae1d56f36a15b7144838ecd214e1e1748a5369fc90c559529b6dc6ecfb218"
+    },
+    {
+      "name": "release_validate_patients.zip",
+      "bytes": 18706053,
+      "publisher_md5": "e4db88e9082f18410de6fd0cb7e74d18",
+      "sha256": "625a96855becf0efe5da339fd3d440aa99597d48f784957a97dacc3fceaa7e40"
+    },
+    {
+      "name": "release_test_patients.zip",
+      "bytes": 18986243,
+      "publisher_md5": "6fd53d331cf19ed4439bf4f46b92ee94",
+      "sha256": "ad3bb981f3453fd7abffb35cc595a1c02197e409c581bff97c1265c33eb00d23"
+    }
+  ],
+  "pathologies": [
+    "Acute COPD exacerbation / infection",
+    "Acute dystonic reactions",
+    "Acute laryngitis",
+    "Acute otitis media",
+    "Acute pulmonary edema",
+    "Acute rhinosinusitis",
+    "Allergic sinusitis",
+    "Anaphylaxis",
+    "Anemia",
+    "Atrial fibrillation",
+    "Boerhaave",
+    "Bronchiectasis",
+    "Bronchiolitis",
+    "Bronchitis",
+    "Bronchospasm / acute asthma exacerbation",
+    "Chagas",
+    "Chronic rhinosinusitis",
+    "Cluster headache",
+    "Croup",
+    "Ebola",
+    "Epiglottitis",
+    "GERD",
+    "Guillain-Barré syndrome",
+    "HIV (initial infection)",
+    "Influenza",
+    "Inguinal hernia",
+    "Larygospasm",
+    "Localized edema",
+    "Myasthenia gravis",
+    "Myocarditis",
+    "PSVT",
+    "Pancreatic neoplasm",
+    "Panic attack",
+    "Pericarditis",
+    "Pneumonia",
+    "Possible NSTEMI / STEMI",
+    "Pulmonary embolism",
+    "Pulmonary neoplasm",
+    "SLE",
+    "Sarcoidosis",
+    "Scombroid food poisoning",
+    "Spontaneous pneumothorax",
+    "Spontaneous rib fracture",
+    "Stable angina",
+    "Tuberculosis",
+    "URTI",
+    "Unstable angina",
+    "Viral pharyngitis",
+    "Whooping cough"
+  ],
+  "evidences": [
+    {
+      "code": "E_0",
+      "type": "B",
+      "antecedent": true,
+      "question": "Have you recently had a viral infection?"
+    },
+    {
+      "code": "E_1",
+      "type": "B",
+      "antecedent": true,
+      "question": "Are you currently being treated or have you recently been treated with an oral antibiotic for an ear infection?"
+    },
+    {
+      "code": "E_10",
+      "type": "B",
+      "antecedent": true,
+      "question": "Are you currently taking or have you recently taken anti-inflammatory drugs (NSAIDs)?"
+    },
+    {
+      "code": "E_100",
+      "type": "B",
+      "antecedent": true,
+      "question": "Do you currently take hormones?"
+    },
+    {
+      "code": "E_101",
+      "type": "B",
+      "antecedent": true,
+      "question": "Have you been hospitalized for an asthma attack in the past year?"
+    },
+    {
+      "code": "E_102",
+      "type": "B",
+      "antecedent": true,
+      "question": "Are you consulting because you have high blood pressure?"
+    },
+    {
+      "code": "E_103",
+      "type": "B",
+      "antecedent": false,
+      "question": "Have you lost your sense of smell?"
+    },
+    {
+      "code": "E_104",
+      "type": "B",
+      "antecedent": true,
+      "question": "Do you have high blood pressure or do you take medications to treat high blood pressure?"
+    },
+    {
+      "code": "E_105",
+      "type": "B",
+      "antecedent": true,
+      "question": "Have you ever had a heart attack or do you have angina (chest pain)?"
+    },
+    {
+      "code": "E_106",
+      "type": "B",
+      "antecedent": true,
+      "question": "Do you have heart failure?"
+    },
+    {
+      "code": "E_107",
+      "type": "B",
+      "antecedent": true,
+      "question": "Have you ever had a stroke?"
+    },
+    {
+      "code": "E_108",
+      "type": "B",
+      "antecedent": true,
+      "question": "Do you have a problem with poor circulation?"
+    },
+    {
+      "code": "E_109",
+      "type": "B",
+      "antecedent": true,
+      "question": "Have you ever had deep vein thrombosis (DVT)?"
+    },
+    {
+      "code": "E_11",
+      "type": "B",
+      "antecedent": true,
+      "question": "Have you breastfed one of your children for more than 9 months?"
+    },
+    {
+      "code": "E_110",
+      "type": "B",
+      "antecedent": true,
+      "question": "Have you been unable to move or get up for more than 3 consecutive days within the last 4 weeks?"
+    },
+    {
+      "code": "E_111",
+      "type": "B",
+      "antecedent": false,
+      "question": "Do you feel like you are dying or were you afraid that you were about do die?"
+    },
+    {
+      "code": "E_112",
+      "type": "B",
+      "antecedent": false,
+      "question": "Do you wheeze while inhaling or is your breathing noisy after coughing spells?"
+    },
+    {
+      "code": "E_113",
+      "type": "B",
+      "antecedent": true,
+      "question": "Do you have chronic kidney failure?"
+    },
+    {
+      "code": "E_114",
+      "type": "B",
+      "antecedent": false,
+      "question": "Are you more irritable or has your mood been very unstable recently?"
+    },
+    {
+      "code": "E_115",
+      "type": "B",
+      "antecedent": true,
+      "question": "Have you had unprotected sex with more than one partner in the last 6 months?"
+    },
+    {
+      "code": "E_116",
+      "type": "B",
+      "antecedent": true,
+      "question": "Have you had a cold in the last 2 weeks?"
+    },
+    {
+      "code": "E_118",
+      "type": "B",
+      "antecedent": true,
+      "question": "Have you ever had pneumonia?"
+    },
+    {
+      "code": "E_119",
+      "type": "B",
+      "antecedent": true,
+      "question": "Have you been diagnosed with chronic sinusitis?"
+    },
+    {
+      "code": "E_12",
+      "type": "B",
+      "antecedent": true,
+      "question": "Do you have a known severe food allergy?"
+    },
+    {
+      "code": "E_120",
+      "type": "B",
+      "antecedent": true,
+      "question": "Do you have polyps in your nose?"
+    },
+    {
+      "code": "E_121",
+      "type": "B",
+      "antecedent": true,
+      "question": "Do you have a deviated nasal septum?"
+    },
+    {
+      "code": "E_123",
+      "type": "B",
+      "antecedent": true,
+      "question": "Do you have a chronic obstructive pulmonary disease (COPD)?"
+    },
+    {
+      "code": "E_124",
+      "type": "B",
+      "antecedent": true,
+      "question": "Do you have asthma or have you ever had to use a bronchodilator in the past?"
+    },
+    {
+      "code": "E_125",
+      "type": "B",
+      "antecedent": true,
+      "question": "Have you ever been diagnosed with gastroesophageal reflux?"
+    },
+    {
+      "code": "E_126",
+      "type": "B",
+      "antecedent": true,
+      "question": "Do you have liver cirrhosis?"
+    },
+    {
+      "code": "E_127",
+      "type": "B",
+      "antecedent": false,
+      "question": "Do you feel that your eyes produce excessive tears?"
+    },
+    {
+      "code": "E_128",
+      "type": "B",
+      "antecedent": false,
+      "question": "Have you ever felt like you were suffocating for a very short time associated with inability to breathe or speak?"
+    },
+    {
+      "code": "E_129",
+      "type": "B",
+      "antecedent": false,
+      "question": "Do you have any lesions, redness or problems on your skin that you believe are related to the condition you are consulting for?"
+    },
+    {
+      "code": "E_13",
+      "type": "B",
+      "antecedent": false,
+      "question": "Do you find that your symptoms have worsened over the last 2 weeks and that progressively less effort is required to cause the symptoms?"
+    },
+    {
+      "code": "E_130",
+      "type": "C",
+      "antecedent": false,
+      "question": "What color is the rash?"
+    },
+    {
+      "code": "E_131",
+      "type": "C",
+      "antecedent": false,
+      "question": "Do your lesions peel off?"
+    },
+    {
+      "code": "E_132",
+      "type": "C",
+      "antecedent": false,
+      "question": "Is the rash swollen?"
+    },
+    {
+      "code": "E_133",
+      "type": "M",
+      "antecedent": false,
+      "question": "Where is the affected region located?"
+    },
+    {
+      "code": "E_134",
+      "type": "C",
+      "antecedent": false,
+      "question": "How intense is the pain caused by the rash?"
+    },
+    {
+      "code": "E_135",
+      "type": "C",
+      "antecedent": false,
+      "question": "Is the lesion (or are the lesions) larger than 1cm?"
+    },
+    {
+      "code": "E_136",
+      "type": "C",
+      "antecedent": false,
+      "question": "How severe is the itching?"
+    },
+    {
+      "code": "E_137",
+      "type": "B",
+      "antecedent": true,
+      "question": "Have you ever had surgery to remove lymph nodes?"
+    },
+    {
+      "code": "E_138",
+      "type": "B",
+      "antecedent": true,
+      "question": "Do you suffer from fibromyalgia?"
+    },
+    {
+      "code": "E_139",
+      "type": "B",
+      "antecedent": true,
+      "question": "Do you have a known heart defect?"
+    },
+    {
+      "code": "E_14",
+      "type": "B",
+      "antecedent": false,
+      "question": "Do you have chest pain even at rest?"
+    },
+    {
+      "code": "E_140",
+      "type": "B",
+      "antecedent": false,
+      "question": "Have you recently had stools that were black (like coal)?"
+    },
+    {
+      "code": "E_141",
+      "type": "B",
+      "antecedent": true,
+      "question": "Did you have your first menstrual period before the age of 12?"
+    },
+    {
+      "code": "E_142",
+      "type": "B",
+      "antecedent": true,
+      "question": "Does your mother suffer from asthma?"
+    },
+    {
+      "code": "E_143",
+      "type": "B",
+      "antecedent": true,
+      "question": "Do you exercise regularly, 4 times per week or more?"
+    },
+    {
+      "code": "E_144",
+      "type": "B",
+      "antecedent": false,
+      "question": "Do you have diffuse (widespread) muscle pain?"
+    },
+    {
+      "code": "E_145",
+      "type": "B",
+      "antecedent": false,
+      "question": "Do you have very abundant or very long menstruation periods?"
+    },
+    {
+      "code": "E_146",
+      "type": "B",
+      "antecedent": true,
+      "question": "Are you taking any new oral anticoagulants ((NOACs)?"
+    },
+    {
+      "code": "E_147",
+      "type": "B",
+      "antecedent": true,
+      "question": "Have you been treated in hospital recently for nausea, agitation, intoxication or aggressive behavior and received medication via an intravenous or intramuscular route?"
+    },
+    {
+      "code": "E_148",
+      "type": "B",
+      "antecedent": false,
+      "question": "Are you feeling nauseous or do you feel like vomiting?"
+    },
+    {
+      "code": "E_149",
+      "type": "B",
+      "antecedent": true,
+      "question": "Do you take a calcium channel blockers (medication)?"
+    },
+    {
+      "code": "E_15",
+      "type": "B",
+      "antecedent": true,
+      "question": "Have you started or taken any antipsychotic medication within the last 7 days?"
+    },
+    {
+      "code": "E_150",
+      "type": "B",
+      "antecedent": false,
+      "question": "Have you been able to pass stools or gas since your symptoms increased?"
+    },
+    {
+      "code": "E_151",
+      "type": "B",
+      "antecedent": false,
+      "question": "Do you have swelling in one or more areas of your body?"
+    },
+    {
+      "code": "E_152",
+      "type": "M",
+      "antecedent": false,
+      "question": "Where is the swelling located?"
+    },
+    {
+      "code": "E_153",
+      "type": "B",
+      "antecedent": true,
+      "question": "Are you being treated for osteoporosis?"
+    },
+    {
+      "code": "E_154",
+      "type": "B",
+      "antecedent": false,
+      "question": "Is your skin much paler than usual?"
+    },
+    {
+      "code": "E_155",
+      "type": "B",
+      "antecedent": false,
+      "question": "Do you feel your heart is beating fast (racing), irregularly (missing a beat) or do you feel palpitations?"
+    },
+    {
+      "code": "E_156",
+      "type": "B",
+      "antecedent": false,
+      "question": "Have you had weakness or paralysis on one side of the face, which may still be present or completely resolved?"
+    },
+    {
+      "code": "E_157",
+      "type": "B",
+      "antecedent": false,
+      "question": "Have you recently had numbness, loss of sensation or tingling, in both arms and legs and around your mouth?"
+    },
+    {
+      "code": "E_158",
+      "type": "B",
+      "antecedent": true,
+      "question": "Were you diagnosed with endocrine disease or a hormone dysfunction?"
+    },
+    {
+      "code": "E_159",
+      "type": "B",
+      "antecedent": false,
+      "question": "Did you lose consciousness?"
+    },
+    {
+      "code": "E_16",
+      "type": "B",
+      "antecedent": true,
+      "question": "Do you feel anxious?"
+    },
+    {
+      "code": "E_160",
+      "type": "B",
+      "antecedent": true,
+      "question": "Were you born prematurely or did you suffer any complication at birth?"
+    },
+    {
+      "code": "E_161",
+      "type": "B",
+      "antecedent": false,
+      "question": "Have you recently had a loss of appetite or do you get full more quickly then usually?"
+    },
+    {
+      "code": "E_162",
+      "type": "B",
+      "antecedent": false,
+      "question": "Have you had an involuntary weight loss over the last 3 months?"
+    },
+    {
+      "code": "E_163",
+      "type": "B",
+      "antecedent": false,
+      "question": "Have you had any vaginal discharge?"
+    },
+    {
+      "code": "E_164",
+      "type": "B",
+      "antecedent": false,
+      "question": "Do you feel your heart is beating very irregularly or in a disorganized pattern?"
+    },
+    {
+      "code": "E_165",
+      "type": "B",
+      "antecedent": true,
+      "question": "Have any of your family members ever had a pneumothorax?"
+    },
+    {
+      "code": "E_166",
+      "type": "B",
+      "antecedent": false,
+      "question": "Did you vomit after coughing?"
+    },
+    {
+      "code": "E_167",
+      "type": "B",
+      "antecedent": true,
+      "question": "Do you think you are pregnant or are you currently pregnant?"
+    },
+    {
+      "code": "E_168",
+      "type": "B",
+      "antecedent": false,
+      "question": "Do you have trouble keeping your tongue in your mouth?"
+    },
+    {
+      "code": "E_169",
+      "type": "B",
+      "antecedent": false,
+      "question": "Is your nose or the back of your throat itchy?"
+    },
+    {
+      "code": "E_17",
+      "type": "B",
+      "antecedent": true,
+      "question": "Are you of Asian descent?"
+    },
+    {
+      "code": "E_170",
+      "type": "B",
+      "antecedent": false,
+      "question": "Do you have severe itching in one or both eyes?"
+    },
+    {
+      "code": "E_171",
+      "type": "B",
+      "antecedent": false,
+      "question": "Do you feel like you are detached from your own body or your surroundings?"
+    },
+    {
+      "code": "E_172",
+      "type": "B",
+      "antecedent": false,
+      "question": "Do you have a hard time opening/raising one or both eyelids?"
+    },
+    {
+      "code": "E_173",
+      "type": "B",
+      "antecedent": false,
+      "question": "Do you have a burning sensation that starts in your stomach then goes up into your throat, and can be associated with a bitter taste in your mouth?"
+    },
+    {
+      "code": "E_174",
+      "type": "B",
+      "antecedent": false,
+      "question": "Have you been unintentionally losing weight or have you lost your appetite?"
+    },
+    {
+      "code": "E_175",
+      "type": "B",
+      "antecedent": false,
+      "question": "Have you noticed any new fatigue, generalized and vague discomfort, diffuse (widespread) muscle aches or a change in your general well-being related to your consultation today?"
+    },
+    {
+      "code": "E_176",
+      "type": "B",
+      "antecedent": false,
+      "question": "Did you previously, or do you currently, have any weakness/paralysis in one or more of your limbs or in your face?"
+    },
+    {
+      "code": "E_177",
+      "type": "B",
+      "antecedent": false,
+      "question": "Do you currently, or did you ever, have numbness, loss of sensitivity or tingling anywhere on your body?"
+    },
+    {
+      "code": "E_178",
+      "type": "B",
+      "antecedent": false,
+      "question": "Have you noticed any unusual bleeding or bruising related to your consultation today?"
+    },
+    {
+      "code": "E_179",
+      "type": "B",
+      "antecedent": false,
+      "question": "Have you noticed light red blood or blood clots in your stool?"
+    },
+    {
+      "code": "E_18",
+      "type": "B",
+      "antecedent": true,
+      "question": "Do you have cystic fibrosis?"
+    },
+    {
+      "code": "E_180",
+      "type": "B",
+      "antecedent": false,
+      "question": "Are you unable to control the direction of your eyes?"
+    },
+    {
+      "code": "E_181",
+      "type": "B",
+      "antecedent": false,
+      "question": "Do you have nasal congestion or a clear runny nose?"
+    },
+    {
+      "code": "E_182",
+      "type": "B",
+      "antecedent": false,
+      "question": "Do you have greenish or yellowish nasal discharge?"
+    },
+    {
+      "code": "E_183",
+      "type": "B",
+      "antecedent": true,
+      "question": "Do you live in a rural area?"
+    },
+    {
+      "code": "E_184",
+      "type": "B",
+      "antecedent": true,
+      "question": "Do you take medication that dilates your blood vessels?"
+    },
+    {
+      "code": "E_185",
+      "type": "B",
+      "antecedent": true,
+      "question": "Have you ever had a head trauma?"
+    },
+    {
+      "code": "E_186",
+      "type": "B",
+      "antecedent": true,
+      "question": "Have you ever been diagnosed with obstructive sleep apnea (OSA)?"
+    },
+    {
+      "code": "E_187",
+      "type": "B",
+      "antecedent": true,
+      "question": "Did you eat dark-fleshed fish (such as tuna) or Swiss cheese before the reaction occurred?"
+    },
+    {
+      "code": "E_188",
+      "type": "B",
+      "antecedent": false,
+      "question": "Do you have pale stools and dark urine?"
+    },
+    {
+      "code": "E_189",
+      "type": "B",
+      "antecedent": true,
+      "question": "Have you had sexual intercourse with an HIV-positive partner in the past 12 months?"
+    },
+    {
+      "code": "E_19",
+      "type": "B",
+      "antecedent": true,
+      "question": "Have you been diagnosed with hyperthyroidism?"
+    },
+    {
+      "code": "E_190",
+      "type": "B",
+      "antecedent": false,
+      "question": "Have you noticed that you produce more saliva than usual?"
+    },
+    {
+      "code": "E_191",
+      "type": "B",
+      "antecedent": true,
+      "question": "Are you a former smoker?"
+    },
+    {
+      "code": "E_192",
+      "type": "B",
+      "antecedent": false,
+      "question": "Do you feel that muscle spasms or soreness in your neck are keeping you from turning your head to one side?"
+    },
+    {
+      "code": "E_193",
+      "type": "B",
+      "antecedent": false,
+      "question": "Do you have annoying muscle spasms in your face, neck or any other part of your body?"
+    },
+    {
+      "code": "E_194",
+      "type": "B",
+      "antecedent": false,
+      "question": "Have you noticed a high pitched sound when breathing in?"
+    },
+    {
+      "code": "E_195",
+      "type": "B",
+      "antecedent": true,
+      "question": "Do you live in the suburbs?"
+    },
+    {
+      "code": "E_196",
+      "type": "B",
+      "antecedent": true,
+      "question": "Have you had surgery within the last month?"
+    },
+    {
+      "code": "E_197",
+      "type": "B",
+      "antecedent": true,
+      "question": "Do you have a known kidney problem resulting in an inability to retain proteins?"
+    },
+    {
+      "code": "E_198",
+      "type": "B",
+      "antecedent": true,
+      "question": "Do you work in agriculture?"
+    },
+    {
+      "code": "E_199",
+      "type": "B",
+      "antecedent": true,
+      "question": "Do you work in construction?"
+    },
+    {
+      "code": "E_2",
+      "type": "B",
+      "antecedent": true,
+      "question": "Are you infected with the human immunodeficiency virus (HIV)?"
+    },
+    {
+      "code": "E_20",
+      "type": "B",
+      "antecedent": true,
+      "question": "Do you have Rheumatoid Arthritis?"
+    },
+    {
+      "code": "E_200",
+      "type": "B",
+      "antecedent": true,
+      "question": "Do you work in the mining sector?"
+    },
+    {
+      "code": "E_201",
+      "type": "B",
+      "antecedent": false,
+      "question": "Do you have a cough?"
+    },
+    {
+      "code": "E_202",
+      "type": "B",
+      "antecedent": false,
+      "question": "Does the person have a whooping cough?"
+    },
+    {
+      "code": "E_203",
+      "type": "B",
+      "antecedent": false,
+      "question": "Do you have intense coughing fits?"
+    },
+    {
+      "code": "E_204",
+      "type": "C",
+      "antecedent": true,
+      "question": "Have you traveled out of the country in the last 4 weeks?"
+    },
+    {
+      "code": "E_205",
+      "type": "B",
+      "antecedent": false,
+      "question": "Do you suddenly have difficulty or an inability to open your mouth or have jaw pain when opening it?"
+    },
+    {
+      "code": "E_206",
+      "type": "B",
+      "antecedent": false,
+      "question": "Do you have painful mouth ulcers or sores?"
+    },
+    {
+      "code": "E_207",
+      "type": "B",
+      "antecedent": true,
+      "question": "Do you live in in a big city?"
+    },
+    {
+      "code": "E_208",
+      "type": "B",
+      "antecedent": true,
+      "question": "Is your BMI less than 18.5, or are you underweight?"
+    },
+    {
+      "code": "E_209",
+      "type": "B",
+      "antecedent": true,
+      "question": "Are your vaccinations up to date?"
+    },
+    {
+      "code": "E_21",
+      "type": "B",
+      "antecedent": true,
+      "question": "Have you ever had a spontaneous pneumothorax?"
+    },
+    {
+      "code": "E_210",
+      "type": "B",
+      "antecedent": false,
+      "question": "Have you recently thrown up blood or something resembling coffee beans?"
+    },
+    {
+      "code": "E_211",
+      "type": "B",
+      "antecedent": false,
+      "question": "Have you vomited several times or have you made several efforts to vomit?"
+    },
+    {
+      "code": "E_212",
+      "type": "B",
+      "antecedent": false,
+      "question": "Have you noticed that the tone of your voice has become deeper, softer or hoarse?"
+    },
+    {
+      "code": "E_213",
+      "type": "B",
+      "antecedent": true,
+      "question": "Have you recently taken decongestants or other substances that may have stimulant effects?"
+    },
+    {
+      "code": "E_214",
+      "type": "B",
+      "antecedent": false,
+      "question": "Have you noticed a wheezing sound when you exhale?"
+    },
+    {
+      "code": "E_215",
+      "type": "B",
+      "antecedent": false,
+      "question": "Do you have symptoms that get worse after eating?"
+    },
+    {
+      "code": "E_216",
+      "type": "B",
+      "antecedent": false,
+      "question": "Do you have pain that is increased with movement?"
+    },
+    {
+      "code": "E_217",
+      "type": "B",
+      "antecedent": false,
+      "question": "Are your symptoms worse when lying down and alleviated while sitting up?"
+    },
+    {
+      "code": "E_218",
+      "type": "B",
+      "antecedent": false,
+      "question": "Do you have symptoms that are increased with physical exertion but alleviated with rest?"
+    },
+    {
+      "code": "E_219",
+      "type": "B",
+      "antecedent": false,
+      "question": "Are your symptoms more prominent at night?"
+    },
+    {
+      "code": "E_22",
+      "type": "B",
+      "antecedent": true,
+      "question": "Do you have a known issue with one of your heart valves?"
+    },
+    {
+      "code": "E_220",
+      "type": "B",
+      "antecedent": false,
+      "question": "Do you have pain that is increased when you breathe in deeply?"
+    },
+    {
+      "code": "E_221",
+      "type": "B",
+      "antecedent": false,
+      "question": "Are the symptoms or pain increased with coughing, with an effort like lifting a weight or from forcing a bowel movement?"
+    },
+    {
+      "code": "E_222",
+      "type": "B",
+      "antecedent": true,
+      "question": "Are you exposed to secondhand cigarette smoke on a daily basis?"
+    },
+    {
+      "code": "E_223",
+      "type": "B",
+      "antecedent": true,
+      "question": "Are there members of your family who have been diagnosed with pancreatic cancer?"
+    },
+    {
+      "code": "E_224",
+      "type": "B",
+      "antecedent": true,
+      "question": "Do you have family members who have had lung cancer?"
+    },
+    {
+      "code": "E_225",
+      "type": "B",
+      "antecedent": true,
+      "question": "Do you have close family members who had a cardiovascular disease problem before the age of 50?"
+    },
+    {
+      "code": "E_226",
+      "type": "B",
+      "antecedent": true,
+      "question": "Are you more likely to develop common allergies than the general population?"
+    },
+    {
+      "code": "E_227",
+      "type": "B",
+      "antecedent": true,
+      "question": "Are you immunosuppressed?"
+    },
+    {
+      "code": "E_23",
+      "type": "B",
+      "antecedent": false,
+      "question": "Do you ever temporarily stop breathing while you’re asleep?"
+    },
+    {
+      "code": "E_24",
+      "type": "B",
+      "antecedent": true,
+      "question": "Have you ever had a diagnosis of anemia?"
+    },
+    {
+      "code": "E_25",
+      "type": "B",
+      "antecedent": true,
+      "question": "Have any of your family members been diagnosed with cluster headaches?"
+    },
+    {
+      "code": "E_26",
+      "type": "B",
+      "antecedent": true,
+      "question": "Do you have any family members who have been diagnosed with anemia?"
+    },
+    {
+      "code": "E_27",
+      "type": "B",
+      "antecedent": true,
+      "question": "Have you ever had a sexually transmitted infection?"
+    },
+    {
+      "code": "E_28",
+      "type": "B",
+      "antecedent": true,
+      "question": "Are there any members of your family who have been diagnosed myasthenia gravis?"
+    },
+    {
+      "code": "E_29",
+      "type": "B",
+      "antecedent": true,
+      "question": "Do any members of your immediate family have a psychiatric illness?"
+    },
+    {
+      "code": "E_3",
+      "type": "B",
+      "antecedent": true,
+      "question": "Have you ever had a pericarditis?"
+    },
+    {
+      "code": "E_30",
+      "type": "B",
+      "antecedent": false,
+      "question": "Do you feel your abdomen is bloated or distended (swollen due to pressure from inside)?"
+    },
+    {
+      "code": "E_31",
+      "type": "B",
+      "antecedent": true,
+      "question": "Do you have severe Chronic Obstructive Pulmonary Disease (COPD)?"
+    },
+    {
+      "code": "E_32",
+      "type": "B",
+      "antecedent": false,
+      "question": "Do you have a decrease in appetite?"
+    },
+    {
+      "code": "E_33",
+      "type": "B",
+      "antecedent": false,
+      "question": "Do you have pain that improves when you lean forward?"
+    },
+    {
+      "code": "E_34",
+      "type": "B",
+      "antecedent": true,
+      "question": "Do you have an active cancer?"
+    },
+    {
+      "code": "E_35",
+      "type": "B",
+      "antecedent": true,
+      "question": "Do you regularly drink coffee or tea?"
+    },
+    {
+      "code": "E_37",
+      "type": "B",
+      "antecedent": true,
+      "question": "Do you have metastatic cancer?"
+    },
+    {
+      "code": "E_38",
+      "type": "B",
+      "antecedent": false,
+      "question": "Do you have pain or weakness in your jaw?"
+    },
+    {
+      "code": "E_39",
+      "type": "B",
+      "antecedent": false,
+      "question": "Have you felt confused or disorientated lately?"
+    },
+    {
+      "code": "E_4",
+      "type": "B",
+      "antecedent": true,
+      "question": "Have you or any member of your family ever had croup?"
+    },
+    {
+      "code": "E_40",
+      "type": "B",
+      "antecedent": true,
+      "question": "Have you been in contact with someone who has had pertussis (whoooping cough)?"
+    },
+    {
+      "code": "E_41",
+      "type": "B",
+      "antecedent": true,
+      "question": "Have you been in contact with a person with similar symptoms in the past 2 weeks?"
+    },
+    {
+      "code": "E_42",
+      "type": "B",
+      "antecedent": false,
+      "question": "Have you been in contact with or ate something that you have an allergy to?"
+    },
+    {
+      "code": "E_43",
+      "type": "B",
+      "antecedent": false,
+      "question": "Have you lost consciousness associated with violent and sustained muscle contractions or had an absence episode?"
+    },
+    {
+      "code": "E_44",
+      "type": "B",
+      "antecedent": true,
+      "question": "Do you take corticosteroids?"
+    },
+    {
+      "code": "E_45",
+      "type": "B",
+      "antecedent": false,
+      "question": "Have you been coughing up blood?"
+    },
+    {
+      "code": "E_46",
+      "type": "B",
+      "antecedent": true,
+      "question": "Have you had 2 or more asthma attacks in the past year?"
+    },
+    {
+      "code": "E_47",
+      "type": "B",
+      "antecedent": true,
+      "question": "Do you suffer from Crohn’s disease or ulcerative colitis (UC)?"
+    },
+    {
+      "code": "E_48",
+      "type": "B",
+      "antecedent": true,
+      "question": "Do you live with 4 or more people?"
+    },
+    {
+      "code": "E_49",
+      "type": "B",
+      "antecedent": true,
+      "question": "Do you attend or work in a daycare?"
+    },
+    {
+      "code": "E_5",
+      "type": "B",
+      "antecedent": true,
+      "question": "Have you ever had fluid in your lungs?"
+    },
+    {
+      "code": "E_50",
+      "type": "B",
+      "antecedent": false,
+      "question": "Have you had significantly increased sweating?"
+    },
+    {
+      "code": "E_51",
+      "type": "B",
+      "antecedent": false,
+      "question": "Have you had diarrhea or an increase in stool frequency?"
+    },
+    {
+      "code": "E_52",
+      "type": "B",
+      "antecedent": false,
+      "question": "Do you have the perception of seeing two images of a single object seen overlapping or adjacent to each other (double vision)?"
+    },
+    {
+      "code": "E_53",
+      "type": "B",
+      "antecedent": false,
+      "question": "Do you have pain somewhere, related to your reason for consulting?"
+    },
+    {
+      "code": "E_54",
+      "type": "M",
+      "antecedent": false,
+      "question": "Characterize your pain:"
+    },
+    {
+      "code": "E_55",
+      "type": "M",
+      "antecedent": false,
+      "question": "Do you feel pain somewhere?"
+    },
+    {
+      "code": "E_56",
+      "type": "C",
+      "antecedent": false,
+      "question": "How intense is the pain?"
+    },
+    {
+      "code": "E_57",
+      "type": "M",
+      "antecedent": false,
+      "question": "Does the pain radiate to another location?"
+    },
+    {
+      "code": "E_58",
+      "type": "C",
+      "antecedent": false,
+      "question": "How precisely is the pain located?"
+    },
+    {
+      "code": "E_59",
+      "type": "C",
+      "antecedent": false,
+      "question": "How fast did the pain appear?"
+    },
+    {
+      "code": "E_6",
+      "type": "B",
+      "antecedent": true,
+      "question": "Do you have chronic pancreatitis?"
+    },
+    {
+      "code": "E_60",
+      "type": "B",
+      "antecedent": true,
+      "question": "Do you consume energy drinks regularly?"
+    },
+    {
+      "code": "E_61",
+      "type": "B",
+      "antecedent": true,
+      "question": "Are you currently using intravenous drugs?"
+    },
+    {
+      "code": "E_62",
+      "type": "B",
+      "antecedent": true,
+      "question": "Do you regularly take stimulant drugs?"
+    },
+    {
+      "code": "E_63",
+      "type": "B",
+      "antecedent": false,
+      "question": "Do you have difficulty articulating words/speaking?"
+    },
+    {
+      "code": "E_64",
+      "type": "B",
+      "antecedent": false,
+      "question": "Do you feel out of breath with minimal physical effort?"
+    },
+    {
+      "code": "E_65",
+      "type": "B",
+      "antecedent": false,
+      "question": "Do you have difficulty swallowing, or have a feeling of discomfort/blockage when swallowing?"
+    },
+    {
+      "code": "E_66",
+      "type": "B",
+      "antecedent": false,
+      "question": "Are you experiencing shortness of breath or difficulty breathing in a significant way?"
+    },
+    {
+      "code": "E_67",
+      "type": "B",
+      "antecedent": false,
+      "question": "Do you have bouts of choking or shortness of breath that wake you up at night?"
+    },
+    {
+      "code": "E_69",
+      "type": "B",
+      "antecedent": true,
+      "question": "Do you have diabetes?"
+    },
+    {
+      "code": "E_7",
+      "type": "B",
+      "antecedent": true,
+      "question": "Do you have a poor diet?"
+    },
+    {
+      "code": "E_70",
+      "type": "B",
+      "antecedent": true,
+      "question": "Are you significantly overweight compared to people of the same height as you?"
+    },
+    {
+      "code": "E_71",
+      "type": "B",
+      "antecedent": true,
+      "question": "Do you have high cholesterol or do you take medications to treat high cholesterol?"
+    },
+    {
+      "code": "E_72",
+      "type": "B",
+      "antecedent": true,
+      "question": "Have you had one or several flare ups of chronic obstructive pulmonary disease (COPD) in the past year?"
+    },
+    {
+      "code": "E_73",
+      "type": "B",
+      "antecedent": true,
+      "question": "In the last month, have you been in contact with anyone infected with the Ebola virus?"
+    },
+    {
+      "code": "E_74",
+      "type": "B",
+      "antecedent": false,
+      "question": "Have you noticed a diffuse (widespread) redness in one or both eyes?"
+    },
+    {
+      "code": "E_75",
+      "type": "B",
+      "antecedent": false,
+      "question": "Do you feel like you are (or were) choking or suffocating?"
+    },
+    {
+      "code": "E_76",
+      "type": "B",
+      "antecedent": false,
+      "question": "Do you feel slightly dizzy or lightheaded?"
+    },
+    {
+      "code": "E_77",
+      "type": "B",
+      "antecedent": false,
+      "question": "Do you have a cough that produces colored or more abundant sputum than usual?"
+    },
+    {
+      "code": "E_78",
+      "type": "B",
+      "antecedent": true,
+      "question": "Do you drink alcohol excessively or do you have an addiction to alcohol?"
+    },
+    {
+      "code": "E_79",
+      "type": "B",
+      "antecedent": true,
+      "question": "Do you smoke cigarettes?"
+    },
+    {
+      "code": "E_8",
+      "type": "B",
+      "antecedent": true,
+      "question": "Do you currently undergo dialysis?"
+    },
+    {
+      "code": "E_80",
+      "type": "B",
+      "antecedent": true,
+      "question": "Have you ever been diagnosed with depression?"
+    },
+    {
+      "code": "E_81",
+      "type": "B",
+      "antecedent": true,
+      "question": "Do you suffer from chronic anxiety?"
+    },
+    {
+      "code": "E_82",
+      "type": "B",
+      "antecedent": false,
+      "question": "Do you feel lightheaded and dizzy or do you feel like you are about to faint?"
+    },
+    {
+      "code": "E_83",
+      "type": "B",
+      "antecedent": false,
+      "question": "Have you noticed weakness in your facial muscles and/or eyes?"
+    },
+    {
+      "code": "E_84",
+      "type": "B",
+      "antecedent": false,
+      "question": "Do you feel weakness in both arms and/or both legs?"
+    },
+    {
+      "code": "E_86",
+      "type": "B",
+      "antecedent": true,
+      "question": "Do you have any close family members who suffer from allergies (any type), hay fever or eczema?"
+    },
+    {
+      "code": "E_87",
+      "type": "B",
+      "antecedent": true,
+      "question": "Do you have any family members who have asthma?"
+    },
+    {
+      "code": "E_88",
+      "type": "B",
+      "antecedent": false,
+      "question": "Do you feel so tired that you are unable to do your usual activities or are you stuck in your bed all day long?"
+    },
+    {
+      "code": "E_89",
+      "type": "B",
+      "antecedent": false,
+      "question": "Do you constantly feel fatigued or do you have non-restful sleep?"
+    },
+    {
+      "code": "E_9",
+      "type": "B",
+      "antecedent": false,
+      "question": "Do you have swollen or painful lymph nodes?"
+    },
+    {
+      "code": "E_90",
+      "type": "B",
+      "antecedent": false,
+      "question": "Do your symptoms of muscle weakness increase with fatigue and/or stress?"
+    },
+    {
+      "code": "E_91",
+      "type": "B",
+      "antecedent": false,
+      "question": "Do you have a fever (either felt or measured with a thermometer)?"
+    },
+    {
+      "code": "E_92",
+      "type": "B",
+      "antecedent": false,
+      "question": "Did your cheeks suddenly turn red?"
+    },
+    {
+      "code": "E_93",
+      "type": "B",
+      "antecedent": false,
+      "question": "Do you have numbness, loss of sensation or tingling in the feet?"
+    },
+    {
+      "code": "E_94",
+      "type": "B",
+      "antecedent": false,
+      "question": "Have you had chills or shivers?"
+    },
+    {
+      "code": "E_95",
+      "type": "B",
+      "antecedent": true,
+      "question": "Do you have Parkinson’s disease?"
+    },
+    {
+      "code": "E_96",
+      "type": "B",
+      "antecedent": false,
+      "question": "Have you gained weight recently?"
+    },
+    {
+      "code": "E_97",
+      "type": "B",
+      "antecedent": false,
+      "question": "Do you have a sore throat?"
+    },
+    {
+      "code": "E_98",
+      "type": "B",
+      "antecedent": true,
+      "question": "Do you have a hiatal hernia?"
+    },
+    {
+      "code": "E_99",
+      "type": "B",
+      "antecedent": true,
+      "question": "Have you ever had a migraine or is a member of your family known to have migraines?"
+    }
+  ],
+  "splits": {
+    "train": {
+      "official_records": 1025602,
+      "official_pathology_counts": {
+        "Acute COPD exacerbation / infection": 17661,
+        "Acute dystonic reactions": 25982,
+        "Acute laryngitis": 24129,
+        "Acute otitis media": 25917,
+        "Acute pulmonary edema": 19018,
+        "Acute rhinosinusitis": 13578,
+        "Allergic sinusitis": 26203,
+        "Anaphylaxis": 27718,
+        "Anemia": 50665,
+        "Atrial fibrillation": 21036,
+        "Boerhaave": 15080,
+        "Bronchiectasis": 18795,
+        "Bronchiolitis": 261,
+        "Bronchitis": 26400,
+        "Bronchospasm / acute asthma exacerbation": 19875,
+        "Chagas": 9252,
+        "Chronic rhinosinusitis": 20579,
+        "Cluster headache": 20804,
+        "Croup": 2852,
+        "Ebola": 718,
+        "Epiglottitis": 17209,
+        "GERD": 25979,
+        "Guillain-Barré syndrome": 22867,
+        "HIV (initial infection)": 29013,
+        "Influenza": 26812,
+        "Inguinal hernia": 20235,
+        "Larygospasm": 10998,
+        "Localized edema": 27825,
+        "Myasthenia gravis": 18566,
+        "Myocarditis": 11073,
+        "PSVT": 18781,
+        "Pancreatic neoplasm": 18846,
+        "Panic attack": 25019,
+        "Pericarditis": 22785,
+        "Pneumonia": 25761,
+        "Possible NSTEMI / STEMI": 21260,
+        "Pulmonary embolism": 27468,
+        "Pulmonary neoplasm": 14457,
+        "SLE": 11867,
+        "Sarcoidosis": 21285,
+        "Scombroid food poisoning": 18535,
+        "Spontaneous pneumothorax": 10162,
+        "Spontaneous rib fracture": 5712,
+        "Stable angina": 16995,
+        "Tuberculosis": 16245,
+        "URTI": 64368,
+        "Unstable angina": 21244,
+        "Viral pharyngitis": 61642,
+        "Whooping cough": 6070
+      },
+      "sampled": 30000,
+      "used": 30000,
+      "excluded_cross_split_feature_duplicates": 0,
+      "missing_labels": 0,
+      "missing_age": 0,
+      "missing_sex": 0,
+      "missing_evidence": 0,
+      "used_class_counts": {
+        "Acute COPD exacerbation / infection": 503,
+        "Acute dystonic reactions": 778,
+        "Acute laryngitis": 711,
+        "Acute otitis media": 760,
+        "Acute pulmonary edema": 568,
+        "Acute rhinosinusitis": 381,
+        "Allergic sinusitis": 779,
+        "Anaphylaxis": 788,
+        "Anemia": 1482,
+        "Atrial fibrillation": 587,
+        "Boerhaave": 473,
+        "Bronchiectasis": 526,
+        "Bronchiolitis": 7,
+        "Bronchitis": 786,
+        "Bronchospasm / acute asthma exacerbation": 581,
+        "Chagas": 260,
+        "Chronic rhinosinusitis": 616,
+        "Cluster headache": 600,
+        "Croup": 79,
+        "Ebola": 21,
+        "Epiglottitis": 516,
+        "GERD": 792,
+        "Guillain-Barré syndrome": 661,
+        "HIV (initial infection)": 840,
+        "Influenza": 783,
+        "Inguinal hernia": 644,
+        "Larygospasm": 317,
+        "Localized edema": 857,
+        "Myasthenia gravis": 538,
+        "Myocarditis": 308,
+        "PSVT": 548,
+        "Pancreatic neoplasm": 531,
+        "Panic attack": 719,
+        "Pericarditis": 665,
+        "Pneumonia": 760,
+        "Possible NSTEMI / STEMI": 576,
+        "Pulmonary embolism": 798,
+        "Pulmonary neoplasm": 449,
+        "SLE": 339,
+        "Sarcoidosis": 593,
+        "Scombroid food poisoning": 552,
+        "Spontaneous pneumothorax": 317,
+        "Spontaneous rib fracture": 165,
+        "Stable angina": 489,
+        "Tuberculosis": 487,
+        "URTI": 1878,
+        "Unstable angina": 606,
+        "Viral pharyngitis": 1825,
+        "Whooping cough": 161
+      }
+    },
+    "validate": {
+      "official_records": 132448,
+      "official_pathology_counts": {
+        "Acute COPD exacerbation / infection": 2076,
+        "Acute dystonic reactions": 3281,
+        "Acute laryngitis": 3407,
+        "Acute otitis media": 3474,
+        "Acute pulmonary edema": 2500,
+        "Acute rhinosinusitis": 1866,
+        "Allergic sinusitis": 2136,
+        "Anaphylaxis": 3754,
+        "Anemia": 6903,
+        "Atrial fibrillation": 2609,
+        "Boerhaave": 2075,
+        "Bronchiectasis": 2319,
+        "Bronchiolitis": 28,
+        "Bronchitis": 3543,
+        "Bronchospasm / acute asthma exacerbation": 2209,
+        "Chagas": 1124,
+        "Chronic rhinosinusitis": 2717,
+        "Cluster headache": 2841,
+        "Croup": 267,
+        "Ebola": 90,
+        "Epiglottitis": 2248,
+        "GERD": 3426,
+        "Guillain-Barré syndrome": 2557,
+        "HIV (initial infection)": 3852,
+        "Influenza": 3590,
+        "Inguinal hernia": 2632,
+        "Larygospasm": 668,
+        "Localized edema": 3694,
+        "Myasthenia gravis": 2159,
+        "Myocarditis": 1547,
+        "PSVT": 2376,
+        "Pancreatic neoplasm": 2582,
+        "Panic attack": 3237,
+        "Pericarditis": 3032,
+        "Pneumonia": 3484,
+        "Possible NSTEMI / STEMI": 2943,
+        "Pulmonary embolism": 3725,
+        "Pulmonary neoplasm": 1891,
+        "SLE": 1579,
+        "Sarcoidosis": 3028,
+        "Scombroid food poisoning": 2250,
+        "Spontaneous pneumothorax": 1405,
+        "Spontaneous rib fracture": 782,
+        "Stable angina": 2340,
+        "Tuberculosis": 2007,
+        "URTI": 8656,
+        "Unstable angina": 2748,
+        "Viral pharyngitis": 8246,
+        "Whooping cough": 545
+      },
+      "sampled": 6000,
+      "used": 5722,
+      "excluded_cross_split_feature_duplicates": 278,
+      "missing_labels": 0,
+      "missing_age": 0,
+      "missing_sex": 0,
+      "missing_evidence": 0,
+      "used_class_counts": {
+        "Acute COPD exacerbation / infection": 74,
+        "Acute dystonic reactions": 129,
+        "Acute laryngitis": 160,
+        "Acute otitis media": 130,
+        "Acute pulmonary edema": 126,
+        "Acute rhinosinusitis": 84,
+        "Allergic sinusitis": 49,
+        "Anaphylaxis": 155,
+        "Anemia": 308,
+        "Atrial fibrillation": 94,
+        "Boerhaave": 89,
+        "Bronchiectasis": 79,
+        "Bronchiolitis": 2,
+        "Bronchitis": 163,
+        "Bronchospasm / acute asthma exacerbation": 72,
+        "Chagas": 51,
+        "Chronic rhinosinusitis": 110,
+        "Cluster headache": 118,
+        "Croup": 9,
+        "Ebola": 5,
+        "Epiglottitis": 93,
+        "GERD": 149,
+        "Guillain-Barré syndrome": 77,
+        "HIV (initial infection)": 175,
+        "Influenza": 172,
+        "Inguinal hernia": 124,
+        "Larygospasm": 8,
+        "Localized edema": 188,
+        "Myasthenia gravis": 64,
+        "Myocarditis": 64,
+        "PSVT": 100,
+        "Pancreatic neoplasm": 115,
+        "Panic attack": 164,
+        "Pericarditis": 126,
+        "Pneumonia": 143,
+        "Possible NSTEMI / STEMI": 140,
+        "Pulmonary embolism": 161,
+        "Pulmonary neoplasm": 80,
+        "SLE": 85,
+        "Sarcoidosis": 136,
+        "Scombroid food poisoning": 113,
+        "Spontaneous pneumothorax": 73,
+        "Spontaneous rib fracture": 40,
+        "Stable angina": 123,
+        "Tuberculosis": 78,
+        "URTI": 408,
+        "Unstable angina": 124,
+        "Viral pharyngitis": 385,
+        "Whooping cough": 7
+      }
+    },
+    "test": {
+      "official_records": 134529,
+      "official_pathology_counts": {
+        "Acute COPD exacerbation / infection": 2153,
+        "Acute dystonic reactions": 3302,
+        "Acute laryngitis": 3217,
+        "Acute otitis media": 3516,
+        "Acute pulmonary edema": 2598,
+        "Acute rhinosinusitis": 1829,
+        "Allergic sinusitis": 2411,
+        "Anaphylaxis": 3799,
+        "Anemia": 6842,
+        "Atrial fibrillation": 2831,
+        "Boerhaave": 2083,
+        "Bronchiectasis": 2454,
+        "Bronchiolitis": 36,
+        "Bronchitis": 3594,
+        "Bronchospasm / acute asthma exacerbation": 2222,
+        "Chagas": 1077,
+        "Chronic rhinosinusitis": 2747,
+        "Cluster headache": 2825,
+        "Croup": 344,
+        "Ebola": 100,
+        "Epiglottitis": 2364,
+        "GERD": 3543,
+        "Guillain-Barré syndrome": 2601,
+        "HIV (initial infection)": 3919,
+        "Influenza": 3554,
+        "Inguinal hernia": 2751,
+        "Larygospasm": 785,
+        "Localized edema": 3734,
+        "Myasthenia gravis": 2215,
+        "Myocarditis": 1478,
+        "PSVT": 2443,
+        "Pancreatic neoplasm": 2585,
+        "Panic attack": 3387,
+        "Pericarditis": 3095,
+        "Pneumonia": 3542,
+        "Possible NSTEMI / STEMI": 2911,
+        "Pulmonary embolism": 3679,
+        "Pulmonary neoplasm": 1918,
+        "SLE": 1564,
+        "Sarcoidosis": 2902,
+        "Scombroid food poisoning": 2486,
+        "Spontaneous pneumothorax": 1343,
+        "Spontaneous rib fracture": 778,
+        "Stable angina": 2386,
+        "Tuberculosis": 2080,
+        "URTI": 8743,
+        "Unstable angina": 2880,
+        "Viral pharyngitis": 8334,
+        "Whooping cough": 549
+      },
+      "sampled": 6000,
+      "used": 5688,
+      "excluded_cross_split_feature_duplicates": 312,
+      "missing_labels": 0,
+      "missing_age": 0,
+      "missing_sex": 0,
+      "missing_evidence": 0,
+      "used_class_counts": {
+        "Acute COPD exacerbation / infection": 76,
+        "Acute dystonic reactions": 126,
+        "Acute laryngitis": 154,
+        "Acute otitis media": 144,
+        "Acute pulmonary edema": 122,
+        "Acute rhinosinusitis": 93,
+        "Allergic sinusitis": 56,
+        "Anaphylaxis": 169,
+        "Anemia": 332,
+        "Atrial fibrillation": 118,
+        "Boerhaave": 72,
+        "Bronchiectasis": 90,
+        "Bronchiolitis": 1,
+        "Bronchitis": 156,
+        "Bronchospasm / acute asthma exacerbation": 73,
+        "Chagas": 48,
+        "Chronic rhinosinusitis": 117,
+        "Cluster headache": 123,
+        "Croup": 17,
+        "Ebola": 4,
+        "Epiglottitis": 112,
+        "GERD": 147,
+        "Guillain-Barré syndrome": 48,
+        "HIV (initial infection)": 176,
+        "Influenza": 163,
+        "Inguinal hernia": 130,
+        "Larygospasm": 9,
+        "Localized edema": 154,
+        "Myasthenia gravis": 71,
+        "Myocarditis": 58,
+        "PSVT": 106,
+        "Pancreatic neoplasm": 131,
+        "Panic attack": 146,
+        "Pericarditis": 119,
+        "Pneumonia": 150,
+        "Possible NSTEMI / STEMI": 121,
+        "Pulmonary embolism": 166,
+        "Pulmonary neoplasm": 89,
+        "SLE": 67,
+        "Sarcoidosis": 110,
+        "Scombroid food poisoning": 129,
+        "Spontaneous pneumothorax": 65,
+        "Spontaneous rib fracture": 41,
+        "Stable angina": 103,
+        "Tuberculosis": 74,
+        "URTI": 405,
+        "Unstable angina": 134,
+        "Viral pharyngitis": 364,
+        "Whooping cough": 9
+      }
+    }
+  },
+  "official_total_records": 1292579
+}

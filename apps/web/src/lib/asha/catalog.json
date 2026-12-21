@@ -1,0 +1,701 @@
+{
+  "version": "asha-1",
+  "rule_version": "1.0.0-experimental",
+  "scenarios": [
+    {
+      "scenario_id": "emergency-breathing",
+      "description": "Fictional extreme breathing difficulty.",
+      "decision": {
+        "rule_engine_version": "1.0.0-experimental",
+        "age_group": "adult_18_64",
+        "confirmed_facts": [
+          {
+            "symptom_id": "severe_breathing_difficulty",
+            "state": "present",
+            "duration_hours": null,
+            "severity": null,
+            "associated_symptoms": []
+          }
+        ],
+        "uncertain_facts": [],
+        "conflicting_facts": [],
+        "conflicting_age_group": false,
+        "unanswered_questions": [
+          {
+            "question_id": "concerning_chest_pain:answer",
+            "kind": "answer",
+            "symptom_id": "concerning_chest_pain",
+            "prompt": "Is there constricting chest pain or pain extending to an arm, neck, or jaw?",
+            "options": [
+              "yes",
+              "no",
+              "unsure"
+            ]
+          },
+          {
+            "question_id": "stroke_signs:answer",
+            "kind": "answer",
+            "symptom_id": "stroke_signs",
+            "prompt": "Within the last 24 hours, was there sudden facial drooping, one-sided arm weakness, or difficulty speaking, including signs that have stopped?",
+            "options": [
+              "yes",
+              "no",
+              "unsure"
+            ]
+          },
+          {
+            "question_id": "immediate_safety_risk:answer",
+            "kind": "answer",
+            "symptom_id": "immediate_safety_risk",
+            "prompt": "Is someone's life in immediate danger, or is the fictional person unable to keep themselves or another person safe?",
+            "options": [
+              "yes",
+              "no",
+              "unsure"
+            ]
+          },
+          {
+            "question_id": "unresponsive:answer",
+            "kind": "answer",
+            "symptom_id": "unresponsive",
+            "prompt": "Has the fictional person collapsed and failed to respond normally?",
+            "options": [
+              "yes",
+              "no",
+              "unsure"
+            ]
+          },
+          {
+            "question_id": "abnormal_skin_colour:answer",
+            "kind": "answer",
+            "symptom_id": "abnormal_skin_colour",
+            "prompt": "Have the lips or skin suddenly become unusually pale, bluish, or grey?",
+            "options": [
+              "yes",
+              "no",
+              "unsure"
+            ]
+          },
+          {
+            "question_id": "unusual_breathlessness:answer",
+            "kind": "answer",
+            "symptom_id": "unusual_breathlessness",
+            "prompt": "Is there new or unusual shortness of breath?",
+            "options": [
+              "yes",
+              "no",
+              "unsure"
+            ]
+          },
+          {
+            "question_id": "runny_nose:answer",
+            "kind": "answer",
+            "symptom_id": "runny_nose",
+            "prompt": "Does the fictional person have a runny or blocked nose?",
+            "options": [
+              "yes",
+              "no",
+              "unsure"
+            ]
+          }
+        ],
+        "unsupported_symptom_ids": [],
+        "applicable_rule_ids": [
+          "E-BREATH-001",
+          "E-CHEST-001",
+          "E-STROKE-001",
+          "E-CRISIS-001",
+          "E-RESPONSE-001",
+          "E-COLOUR-001",
+          "U-BREATH-001",
+          "S-COLD-001",
+          "S-COLD-002",
+          "S-RISK-001",
+          "SC-COLD-001"
+        ],
+        "matched_rules": [
+          {
+            "rule_id": "E-BREATH-001",
+            "description": "Reported extreme breathing difficulty.",
+            "urgency": "EMERGENCY",
+            "applicable_population": "any_fictional_age",
+            "matched_conditions": [
+              {
+                "kind": "state",
+                "symptom_id": "severe_breathing_difficulty",
+                "equals": "present"
+              }
+            ],
+            "source": {
+              "title": "NHS: Shortness of breath",
+              "source_url": "https://www.nhs.uk/symptoms/shortness-of-breath/",
+              "source_version": "2024-01-30",
+              "accessed_on": "2026-12-18",
+              "intended_context": "Public symptom guidance for seeking care in the United Kingdom; separate child guidance is included."
+            },
+            "review_status": "experimental_unreviewed",
+            "known_limitations": "Experimental qualitative translation of public UK guidance. No clinical review, diagnostic assessment, or validation for India or home triage. Only this reported danger sign is encoded; pediatric signs and other causes are incompletely represented."
+          }
+        ],
+        "retained_rule_matches": [],
+        "source_references": [
+          {
+            "title": "NHS: Shortness of breath",
+            "source_url": "https://www.nhs.uk/symptoms/shortness-of-breath/",
+            "source_version": "2024-01-30",
+            "accessed_on": "2026-12-18",
+            "intended_context": "Public symptom guidance for seeking care in the United Kingdom; separate child guidance is included."
+          }
+        ],
+        "ml_signal": {
+          "availability": "not_configured",
+          "proposed_urgency": null,
+          "eligible": false
+        },
+        "llm_signal": {
+          "availability": "not_configured",
+          "proposed_urgency": null,
+          "eligible": false
+        },
+        "deterministic_urgency": "EMERGENCY",
+        "retained_safety_urgency": null,
+        "final_urgency": "EMERGENCY",
+        "human_review_required": true,
+        "review_reasons": [
+          "MISSING_INFORMATION"
+        ],
+        "decision_reasons": [
+          "DETERMINISTIC_RULE_MATCH",
+          "HUMAN_REVIEW_REQUIRED"
+        ],
+        "clinical_validation": false
+      }
+    },
+    {
+      "scenario_id": "urgent-breathlessness",
+      "description": "Fictional adult with unusual breathing difficulty but no reported emergency signs.",
+      "decision": {
+        "rule_engine_version": "1.0.0-experimental",
+        "age_group": "adult_18_64",
+        "confirmed_facts": [
+          {
+            "symptom_id": "severe_breathing_difficulty",
+            "state": "absent",
+            "duration_hours": null,
+            "severity": null,
+            "associated_symptoms": []
+          },
+          {
+            "symptom_id": "concerning_chest_pain",
+            "state": "absent",
+            "duration_hours": null,
+            "severity": null,
+            "associated_symptoms": []
+          },
+          {
+            "symptom_id": "stroke_signs",
+            "state": "absent",
+            "duration_hours": null,
+            "severity": null,
+            "associated_symptoms": []
+          },
+          {
+            "symptom_id": "immediate_safety_risk",
+            "state": "absent",
+            "duration_hours": null,
+            "severity": null,
+            "associated_symptoms": []
+          },
+          {
+            "symptom_id": "unresponsive",
+            "state": "absent",
+            "duration_hours": null,
+            "severity": null,
+            "associated_symptoms": []
+          },
+          {
+            "symptom_id": "abnormal_skin_colour",
+            "state": "absent",
+            "duration_hours": null,
+            "severity": null,
+            "associated_symptoms": []
+          },
+          {
+            "symptom_id": "unusual_breathlessness",
+            "state": "present",
+            "duration_hours": null,
+            "severity": null,
+            "associated_symptoms": []
+          }
+        ],
+        "uncertain_facts": [],
+        "conflicting_facts": [],
+        "conflicting_age_group": false,
+        "unanswered_questions": [
+          {
+            "question_id": "runny_nose:answer",
+            "kind": "answer",
+            "symptom_id": "runny_nose",
+            "prompt": "Does the fictional person have a runny or blocked nose?",
+            "options": [
+              "yes",
+              "no",
+              "unsure"
+            ]
+          }
+        ],
+        "unsupported_symptom_ids": [],
+        "applicable_rule_ids": [
+          "E-BREATH-001",
+          "E-CHEST-001",
+          "E-STROKE-001",
+          "E-CRISIS-001",
+          "E-RESPONSE-001",
+          "E-COLOUR-001",
+          "U-BREATH-001",
+          "S-COLD-001",
+          "S-COLD-002",
+          "S-RISK-001",
+          "SC-COLD-001"
+        ],
+        "matched_rules": [
+          {
+            "rule_id": "U-BREATH-001",
+            "description": "Reported new or unusual breathlessness.",
+            "urgency": "URGENT",
+            "applicable_population": "any_fictional_age",
+            "matched_conditions": [
+              {
+                "kind": "state",
+                "symptom_id": "unusual_breathlessness",
+                "equals": "present"
+              }
+            ],
+            "source": {
+              "title": "NHS: Shortness of breath",
+              "source_url": "https://www.nhs.uk/symptoms/shortness-of-breath/",
+              "source_version": "2024-01-30",
+              "accessed_on": "2026-12-18",
+              "intended_context": "Public symptom guidance for seeking care in the United Kingdom; separate child guidance is included."
+            },
+            "review_status": "experimental_unreviewed",
+            "known_limitations": "Experimental qualitative translation of public UK guidance. No clinical review, diagnostic assessment, or validation for India or home triage. UK urgent advice mapped to an ordinal demo category; pediatric or severe cases may require greater urgency and human assessment."
+          }
+        ],
+        "retained_rule_matches": [],
+        "source_references": [
+          {
+            "title": "NHS: Shortness of breath",
+            "source_url": "https://www.nhs.uk/symptoms/shortness-of-breath/",
+            "source_version": "2024-01-30",
+            "accessed_on": "2026-12-18",
+            "intended_context": "Public symptom guidance for seeking care in the United Kingdom; separate child guidance is included."
+          }
+        ],
+        "ml_signal": {
+          "availability": "not_configured",
+          "proposed_urgency": null,
+          "eligible": false
+        },
+        "llm_signal": {
+          "availability": "not_configured",
+          "proposed_urgency": null,
+          "eligible": false
+        },
+        "deterministic_urgency": "URGENT",
+        "retained_safety_urgency": null,
+        "final_urgency": "URGENT",
+        "human_review_required": true,
+        "review_reasons": [
+          "MISSING_INFORMATION"
+        ],
+        "decision_reasons": [
+          "DETERMINISTIC_RULE_MATCH",
+          "HUMAN_REVIEW_REQUIRED"
+        ],
+        "clinical_validation": false
+      }
+    },
+    {
+      "scenario_id": "soon-worsening",
+      "description": "Fictional adult with worsening nasal symptoms and negative danger screen.",
+      "decision": {
+        "rule_engine_version": "1.0.0-experimental",
+        "age_group": "adult_18_64",
+        "confirmed_facts": [
+          {
+            "symptom_id": "severe_breathing_difficulty",
+            "state": "absent",
+            "duration_hours": null,
+            "severity": null,
+            "associated_symptoms": []
+          },
+          {
+            "symptom_id": "concerning_chest_pain",
+            "state": "absent",
+            "duration_hours": null,
+            "severity": null,
+            "associated_symptoms": []
+          },
+          {
+            "symptom_id": "stroke_signs",
+            "state": "absent",
+            "duration_hours": null,
+            "severity": null,
+            "associated_symptoms": []
+          },
+          {
+            "symptom_id": "immediate_safety_risk",
+            "state": "absent",
+            "duration_hours": null,
+            "severity": null,
+            "associated_symptoms": []
+          },
+          {
+            "symptom_id": "unresponsive",
+            "state": "absent",
+            "duration_hours": null,
+            "severity": null,
+            "associated_symptoms": []
+          },
+          {
+            "symptom_id": "abnormal_skin_colour",
+            "state": "absent",
+            "duration_hours": null,
+            "severity": null,
+            "associated_symptoms": []
+          },
+          {
+            "symptom_id": "unusual_breathlessness",
+            "state": "absent",
+            "duration_hours": null,
+            "severity": null,
+            "associated_symptoms": []
+          },
+          {
+            "symptom_id": "runny_nose",
+            "state": "present",
+            "duration_hours": null,
+            "severity": null,
+            "associated_symptoms": []
+          },
+          {
+            "symptom_id": "worsening_symptoms",
+            "state": "present",
+            "duration_hours": null,
+            "severity": null,
+            "associated_symptoms": []
+          }
+        ],
+        "uncertain_facts": [],
+        "conflicting_facts": [],
+        "conflicting_age_group": false,
+        "unanswered_questions": [],
+        "unsupported_symptom_ids": [],
+        "applicable_rule_ids": [
+          "E-BREATH-001",
+          "E-CHEST-001",
+          "E-STROKE-001",
+          "E-CRISIS-001",
+          "E-RESPONSE-001",
+          "E-COLOUR-001",
+          "U-BREATH-001",
+          "S-COLD-001",
+          "S-COLD-002",
+          "S-RISK-001",
+          "SC-COLD-001"
+        ],
+        "matched_rules": [
+          {
+            "rule_id": "S-COLD-001",
+            "description": "Reported nasal symptoms with worsening course.",
+            "urgency": "SOON",
+            "applicable_population": "adult_18_64",
+            "matched_conditions": [
+              {
+                "kind": "state",
+                "symptom_id": "runny_nose",
+                "equals": "present"
+              },
+              {
+                "kind": "state",
+                "symptom_id": "worsening_symptoms",
+                "equals": "present"
+              }
+            ],
+            "source": {
+              "title": "NHS: Common cold",
+              "source_url": "https://www.nhs.uk/conditions/common-cold/",
+              "source_version": "2024-03-22",
+              "accessed_on": "2026-12-18",
+              "intended_context": "Public UK guidance on typical cold symptoms, home management and situations for GP review."
+            },
+            "review_status": "experimental_unreviewed",
+            "known_limitations": "Experimental qualitative translation of public UK guidance. No clinical review, diagnostic assessment, or validation for India or home triage. UK GP review guidance is mapped to SOON solely for prototype demonstration; no precise time-to-care is claimed."
+          }
+        ],
+        "retained_rule_matches": [],
+        "source_references": [
+          {
+            "title": "NHS: Common cold",
+            "source_url": "https://www.nhs.uk/conditions/common-cold/",
+            "source_version": "2024-03-22",
+            "accessed_on": "2026-12-18",
+            "intended_context": "Public UK guidance on typical cold symptoms, home management and situations for GP review."
+          }
+        ],
+        "ml_signal": {
+          "availability": "not_configured",
+          "proposed_urgency": null,
+          "eligible": false
+        },
+        "llm_signal": {
+          "availability": "not_configured",
+          "proposed_urgency": null,
+          "eligible": false
+        },
+        "deterministic_urgency": "SOON",
+        "retained_safety_urgency": null,
+        "final_urgency": "SOON",
+        "human_review_required": false,
+        "review_reasons": [],
+        "decision_reasons": [
+          "DETERMINISTIC_RULE_MATCH"
+        ],
+        "clinical_validation": false
+      }
+    },
+    {
+      "scenario_id": "incomplete-information",
+      "description": "Fictional nasal symptom with most questions unanswered.",
+      "decision": {
+        "rule_engine_version": "1.0.0-experimental",
+        "age_group": "adult_18_64",
+        "confirmed_facts": [
+          {
+            "symptom_id": "runny_nose",
+            "state": "present",
+            "duration_hours": null,
+            "severity": null,
+            "associated_symptoms": []
+          },
+          {
+            "symptom_id": "severe_breathing_difficulty",
+            "state": "absent",
+            "duration_hours": null,
+            "severity": null,
+            "associated_symptoms": []
+          }
+        ],
+        "uncertain_facts": [],
+        "conflicting_facts": [],
+        "conflicting_age_group": false,
+        "unanswered_questions": [
+          {
+            "question_id": "concerning_chest_pain:answer",
+            "kind": "answer",
+            "symptom_id": "concerning_chest_pain",
+            "prompt": "Is there constricting chest pain or pain extending to an arm, neck, or jaw?",
+            "options": [
+              "yes",
+              "no",
+              "unsure"
+            ]
+          },
+          {
+            "question_id": "stroke_signs:answer",
+            "kind": "answer",
+            "symptom_id": "stroke_signs",
+            "prompt": "Within the last 24 hours, was there sudden facial drooping, one-sided arm weakness, or difficulty speaking, including signs that have stopped?",
+            "options": [
+              "yes",
+              "no",
+              "unsure"
+            ]
+          },
+          {
+            "question_id": "immediate_safety_risk:answer",
+            "kind": "answer",
+            "symptom_id": "immediate_safety_risk",
+            "prompt": "Is someone's life in immediate danger, or is the fictional person unable to keep themselves or another person safe?",
+            "options": [
+              "yes",
+              "no",
+              "unsure"
+            ]
+          },
+          {
+            "question_id": "unresponsive:answer",
+            "kind": "answer",
+            "symptom_id": "unresponsive",
+            "prompt": "Has the fictional person collapsed and failed to respond normally?",
+            "options": [
+              "yes",
+              "no",
+              "unsure"
+            ]
+          },
+          {
+            "question_id": "abnormal_skin_colour:answer",
+            "kind": "answer",
+            "symptom_id": "abnormal_skin_colour",
+            "prompt": "Have the lips or skin suddenly become unusually pale, bluish, or grey?",
+            "options": [
+              "yes",
+              "no",
+              "unsure"
+            ]
+          },
+          {
+            "question_id": "unusual_breathlessness:answer",
+            "kind": "answer",
+            "symptom_id": "unusual_breathlessness",
+            "prompt": "Is there new or unusual shortness of breath?",
+            "options": [
+              "yes",
+              "no",
+              "unsure"
+            ]
+          },
+          {
+            "question_id": "runny_nose:duration_hours",
+            "kind": "duration_hours",
+            "symptom_id": "runny_nose",
+            "prompt": "How many hours have the nasal symptoms lasted?",
+            "options": [
+              "unsure"
+            ]
+          },
+          {
+            "question_id": "runny_nose:severity",
+            "kind": "severity",
+            "symptom_id": "runny_nose",
+            "prompt": "How severe are the reported nasal symptoms?",
+            "options": [
+              "mild",
+              "moderate",
+              "severe",
+              "unsure"
+            ]
+          },
+          {
+            "question_id": "gradual_onset:answer",
+            "kind": "answer",
+            "symptom_id": "gradual_onset",
+            "prompt": "Did the nasal symptoms develop gradually?",
+            "options": [
+              "yes",
+              "no",
+              "unsure"
+            ]
+          },
+          {
+            "question_id": "worsening_symptoms:answer",
+            "kind": "answer",
+            "symptom_id": "worsening_symptoms",
+            "prompt": "Are the nasal symptoms worsening?",
+            "options": [
+              "yes",
+              "no",
+              "unsure"
+            ]
+          },
+          {
+            "question_id": "not_improving:answer",
+            "kind": "answer",
+            "symptom_id": "not_improving",
+            "prompt": "Have the nasal symptoms failed to improve?",
+            "options": [
+              "yes",
+              "no",
+              "unsure"
+            ]
+          },
+          {
+            "question_id": "fever_or_chills:answer",
+            "kind": "answer",
+            "symptom_id": "fever_or_chills",
+            "prompt": "Is there fever, feeling unusually hot, or shivering?",
+            "options": [
+              "yes",
+              "no",
+              "unsure"
+            ]
+          },
+          {
+            "question_id": "chest_discomfort:answer",
+            "kind": "answer",
+            "symptom_id": "chest_discomfort",
+            "prompt": "Is there any chest discomfort?",
+            "options": [
+              "yes",
+              "no",
+              "unsure"
+            ]
+          },
+          {
+            "question_id": "higher_risk_context:answer",
+            "kind": "answer",
+            "symptom_id": "higher_risk_context",
+            "prompt": "Is there pregnancy, a long-term medical condition, weakened immunity, or another known increased-risk context?",
+            "options": [
+              "yes",
+              "no",
+              "unsure"
+            ]
+          },
+          {
+            "question_id": "other_symptoms:answer",
+            "kind": "answer",
+            "symptom_id": "other_symptoms",
+            "prompt": "Are there other symptoms or concerns beyond the facts already described?",
+            "options": [
+              "yes",
+              "no",
+              "unsure"
+            ]
+          }
+        ],
+        "unsupported_symptom_ids": [],
+        "applicable_rule_ids": [
+          "E-BREATH-001",
+          "E-CHEST-001",
+          "E-STROKE-001",
+          "E-CRISIS-001",
+          "E-RESPONSE-001",
+          "E-COLOUR-001",
+          "U-BREATH-001",
+          "S-COLD-001",
+          "S-COLD-002",
+          "S-RISK-001",
+          "SC-COLD-001"
+        ],
+        "matched_rules": [],
+        "retained_rule_matches": [],
+        "source_references": [],
+        "ml_signal": {
+          "availability": "not_configured",
+          "proposed_urgency": null,
+          "eligible": false
+        },
+        "llm_signal": {
+          "availability": "not_configured",
+          "proposed_urgency": null,
+          "eligible": false
+        },
+        "deterministic_urgency": null,
+        "retained_safety_urgency": null,
+        "final_urgency": null,
+        "human_review_required": true,
+        "review_reasons": [
+          "MISSING_INFORMATION"
+        ],
+        "decision_reasons": [
+          "NO_ELIGIBLE_URGENCY",
+          "HUMAN_REVIEW_REQUIRED"
+        ],
+        "clinical_validation": false
+      }
+    }
+  ]
+}

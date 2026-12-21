@@ -1,0 +1,58 @@
+name: NABZ CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      NEXT_TELEMETRY_DISABLED: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+      - uses: astral-sh/setup-uv@v6
+        with:
+          enable-cache: true
+          cache-dependency-glob: apps/api/uv.lock
+      - name: Install backend dependencies
+        working-directory: apps/api
+        run: uv sync --locked --group research
+      - name: Backend checks
+        working-directory: apps/api
+        run: |
+          uv run --locked ruff check .
+          uv run --locked ruff format --check .
+          uv run --locked mypy nabz migrations tests
+          uv run --locked --group research pytest
+      - name: Independent fictional emergency safety gate
+        working-directory: apps/api
+        run: uv run --locked python -m nabz.research.safety --gate
+      - name: Install frontend dependencies
+        run: npm ci --no-audit --no-fund
+      - name: Frontend checks
+        run: |
+          npm run lint
+          npm run typecheck
+          npm run build
+      - name: Install Chromium
+        run: npx playwright install --with-deps chromium
+      - name: End-to-end checks
+        run: npm run test:e2e
+      - name: Aggregate independent safety and crisis evidence
+        working-directory: apps/api
+        run: uv run --locked --group research python -m nabz.research.combine --crisis-dir ../web/test-results --gate
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: playwright-results
+          path: apps/web/test-results/
+          if-no-files-found: ignore

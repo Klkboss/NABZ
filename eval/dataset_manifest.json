@@ -1,0 +1,23 @@
+{
+  "dataset": "DDXPlus Dataset (English)",
+  "version": 2,
+  "doi": "10.6084/m9.figshare.22687585.v2",
+  "official_source": "https://figshare.com/articles/dataset/DDXPlus_Dataset_English_/22687585",
+  "metadata_url": "https://api.figshare.com/v2/articles/22687585/versions/2",
+  "documentation_url": "https://github.com/mila-iqia/ddxplus",
+  "paper_url": "https://proceedings.neurips.cc/paper_files/paper/2022/hash/cae73a974390c0edd95ae7aeae09139c-Abstract.html",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": ["Arsene Fansi Tchango", "Rishab Goel", "Zhi Wen", "Julien Martel", "Joumana Ghosn"],
+  "source_checked_on": "2026-12-21",
+  "synthetic": true,
+  "published_pathologies": 49,
+  "published_evidences": 223,
+  "files": [
+    {"name": "release_evidences.json", "url": "https://ndownloader.figshare.com/files/40278013", "bytes": 120263, "md5": "0660962abe0bbf99e1fb77188c253597"},
+    {"name": "release_conditions.json", "url": "https://ndownloader.figshare.com/files/62561569", "bytes": 20889, "md5": "a992eadcff3099dd72e1820fbd2115aa"},
+    {"name": "release_train_patients.zip", "url": "https://ndownloader.figshare.com/files/40278019", "bytes": 140923730, "md5": "f75a78420ccb061951daa4db2d62139b"},
+    {"name": "release_validate_patients.zip", "url": "https://ndownloader.figshare.com/files/40278022", "bytes": 18706053, "md5": "e4db88e9082f18410de6fd0cb7e74d18"},
+    {"name": "release_test_patients.zip", "url": "https://ndownloader.figshare.com/files/40278016", "bytes": 18986243, "md5": "6fd53d331cf19ed4439bf4f46b92ee94"}
+  ]
+}
